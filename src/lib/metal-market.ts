@@ -1,5 +1,6 @@
 export const METAL_HISTORY_START = '2012-06-05';
 export const MARKET_REFRESH_COOLDOWN = 10_000;
+export const MARKET_QUOTE_INTERVAL = 30_000;
 
 export const marketMetals = {
   silver: { code: 'AGTD', instrument: 'Ag(T+D)', gramsPerUnit: 1000 },

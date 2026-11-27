@@ -1,29 +1,38 @@
 'use client';
 
-import { Skeleton } from 'antd';
+import { Alert, Button, Skeleton } from 'antd';
 import { CheckOutlined } from '@ant-design/icons';
 import { useTranslations } from 'next-intl';
+import { useMaterialPricingGroups } from './materialPricingGroupsProvider';
 import switcherStyles from './materialPricingGroupSwitcher.module.css';
 
+const preferredGroupNames = new Set(['S925亮银', 'S925亮银配饰']);
+
 export function MaterialPricingGroupSwitcher({
-  groups,
   selected,
-  loading,
   onChange,
 }: {
-  groups: { id: string; name: string }[];
   selected?: string;
-  loading: boolean;
   onChange: (id: string) => void;
 }) {
   const t = useTranslations('materialPricing');
   const common = useTranslations('common');
+  const { data, loading, failed, refreshGroups } = useMaterialPricingGroups();
+  const groups = data.items;
   return (
     <section
       className={switcherStyles.section}
       aria-label={t('chooseGroup')}
       aria-busy={loading && !groups.length}
     >
+      {failed && (
+        <Alert
+          type="error"
+          showIcon
+          message={t('loadError')}
+          action={<Button onClick={refreshGroups}>{t('refresh')}</Button>}
+        />
+      )}
       <span className={switcherStyles.label}>{t('groupName')}</span>
       {loading && !groups.length ? (
         <div className={switcherStyles.options} role="status" aria-label={common('loading')}>
@@ -34,7 +43,11 @@ export function MaterialPricingGroupSwitcher({
       ) : groups.length ? (
         <div className={switcherStyles.options} role="group" aria-label={t('chooseGroup')}>
           {[...groups]
-            .sort((a, b) => a.name.localeCompare(b.name, 'zh-CN'))
+            .sort((a, b) => {
+              const aPreferred = Number(preferredGroupNames.has(a.name));
+              const bPreferred = Number(preferredGroupNames.has(b.name));
+              return bPreferred - aPreferred || a.name.localeCompare(b.name, 'zh-CN');
+            })
             .map((group) => (
               <button
                 key={group.id}

@@ -16,7 +16,7 @@ import { SchemeImpact } from './schemeImpact';
 import css from './priceSchemes.module.css';
 const empty: SchemeInput = {
   name: '',
-  formula: 'direct / (1 - 5%)',
+  formula: '',
   rounding: 'CENT',
   common: false,
   position: 0,
@@ -209,17 +209,21 @@ export function PriceSchemesPage() {
       >
         {privacy ? (
           <Alert type="info" message={t('privacyHelp')} />
-        ) : impact ? (
-          <SchemeImpact impact={impact} excluded={excluded} onChange={setExcluded} />
-        ) : (
-          <SchemeFormulaEditor
-            value={draft}
-            onChange={(value) => {
-              setDraft(value);
-              setDirty(true);
-            }}
-          />
-        )}
+        ) : open ? (
+          <>
+            <div hidden={!!impact}>
+              <SchemeFormulaEditor
+                value={draft}
+                disabled={busy || !!impact}
+                onChange={(value) => {
+                  setDraft(value);
+                  setDirty(true);
+                }}
+              />
+            </div>
+            {impact && <SchemeImpact impact={impact} excluded={excluded} onChange={setExcluded} />}
+          </>
+        ) : null}
       </Drawer>
     </div>
   );

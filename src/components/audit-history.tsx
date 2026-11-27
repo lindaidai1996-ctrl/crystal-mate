@@ -9,6 +9,8 @@ import { imageThumbnailUrl } from '@/lib/image-storage';
 import { PaginatedTable } from './paginated-table';
 import {
   auditEntityTypes,
+  auditObjectLabel,
+  auditReferenceLabel,
   type AuditEntry,
   type AuditPage,
   type RecordProvenance,
@@ -127,6 +129,7 @@ export function RecordAuditPanel({
 
 export function AuditHistory({ entityType, entityId }: { entityType?: string; entityId?: string }) {
   const t = useTranslations('audit');
+  const priceSchemes = useTranslations('priceSchemes');
   const privacy = usePrivacyMode();
   const [data, setData] = useState<AuditPage>({ items: [], total: 0, actors: [], references: {} });
   const [actorId, setActorId] = useState<string>();
@@ -187,6 +190,12 @@ export function AuditHistory({ entityType, entityId }: { entityType?: string; en
       return t(entry.action === 'DELETE' ? 'bulkDelete' : 'bulkUpdate');
     return t(entry.action);
   }
+  function typeLabel(type: string) {
+    return t.has(`entities.${type}`) ? t(`entities.${type}`) : t('object');
+  }
+  function fieldLabel(field: string) {
+    return t.has(`fields.${field}`) ? t(`fields.${field}`) : t('field');
+  }
   function value(field: string, raw: unknown) {
     if (privacy && privateField.test(field)) return t('privacyHidden');
     if (raw === undefined || raw === null || raw === '') return t('none');
@@ -196,20 +205,18 @@ export function AuditHistory({ entityType, entityId }: { entityType?: string; en
       ['objectKey', 'coverObjectKey', 'avatarObjectKey', 'sourceKey'].includes(field) &&
       /^images\//.test(raw)
     )
-      return (
-        <Image
-          src={imageThumbnailUrl(raw, 640)}
-          alt={t.has(`fields.${field}`) ? t(`fields.${field}`) : field}
-          width={140}
-        />
-      );
-    if (typeof raw === 'string' && /^[A-Z_]+$/.test(raw) && t.has(`values.${raw}`))
-      return t(`values.${raw}`);
+      return <Image src={imageThumbnailUrl(raw, 640)} alt={fieldLabel(field)} width={140} />;
+    if (typeof raw === 'string' && /^[A-Z_]+$/.test(raw)) {
+      if (['mode', 'rounding', 'error'].includes(field) && priceSchemes.has(raw))
+        return priceSchemes(raw);
+      if (t.has(`values.${raw}`)) return t(`values.${raw}`);
+    }
     if (typeof raw === 'string' && field.endsWith('Id'))
-      return data.references[raw] ?? t('related');
-    if (field === 'priceCents' && typeof raw === 'number') return `¥${(raw / 100).toFixed(2)}`;
+      return auditReferenceLabel(data.references, raw) ?? t('related');
+    if (field.endsWith('Cents') && typeof raw === 'number') return `¥${(raw / 100).toFixed(2)}`;
     return typeof raw === 'object' ? JSON.stringify(raw, null, 2) : String(raw);
   }
+  const objectLabel = (entry: AuditEntry) => auditObjectLabel(entry, data.references);
   const fields = detail?.changedFields.filter((field) => !technicalField.test(field)) ?? [];
   return (
     <>
@@ -301,23 +308,26 @@ export function AuditHistory({ entityType, entityId }: { entityType?: string; en
       ) : (
         <PaginatedTable<AuditEntry>
           rowKey="id"
-          mobileRender={(item) => (
-            <div data-audit-mobile-row>
-              <div className={auditStyles.mobileHeading}>
-                <strong>{item.entityLabel}</strong>
-                <Tag>{actionLabel(item)}</Tag>
+          mobileRender={(item) => {
+            const name = objectLabel(item);
+            return (
+              <div data-audit-mobile-row>
+                <div className={auditStyles.mobileHeading}>
+                  <strong>{name ?? typeLabel(item.entityType)}</strong>
+                  <Tag>{actionLabel(item)}</Tag>
+                </div>
+                {name && <p className={auditStyles.description}>{typeLabel(item.entityType)}</p>}
+                <p>
+                  {item.actorNickname || item.actorUsername || t('system')} ·{' '}
+                  {formatTime(item.createdAt)}
+                </p>
+                <Space wrap>
+                  <Button onClick={() => setDetail(item)}>{t('detail')}</Button>
+                  <Button onClick={() => showOperation(item)}>{t('sameOperation')}</Button>
+                </Space>
               </div>
-              <p className={auditStyles.description}>{t(`entities.${item.entityType}`)}</p>
-              <p>
-                {item.actorNickname || item.actorUsername || t('system')} ·{' '}
-                {formatTime(item.createdAt)}
-              </p>
-              <Space wrap>
-                <Button onClick={() => setDetail(item)}>{t('detail')}</Button>
-                <Button onClick={() => showOperation(item)}>{t('sameOperation')}</Button>
-              </Space>
-            </div>
-          )}
+            );
+          }}
           dataSource={data.items}
           loading={loading}
           size="small"
@@ -347,14 +357,16 @@ export function AuditHistory({ entityType, entityId }: { entityType?: string; en
             },
             {
               title: t('object'),
-              render: (_, item) => (
-                <>
-                  <div>{item.entityLabel}</div>
-                  <small className={auditStyles.description}>
-                    {t(`entities.${item.entityType}`)}
-                  </small>
-                </>
-              ),
+              render: (_, item) => {
+                const name = objectLabel(item);
+                const type = typeLabel(item.entityType);
+                return (
+                  <>
+                    <div>{name ?? type}</div>
+                    {name && <small className={auditStyles.description}>{type}</small>}
+                  </>
+                );
+              },
             },
             {
               title: t('action'),
@@ -400,7 +412,7 @@ export function AuditHistory({ entityType, entityId }: { entityType?: string; en
         {detail && (
           <>
             <p>
-              <strong>{detail.entityLabel}</strong>
+              <strong>{objectLabel(detail) ?? typeLabel(detail.entityType)}</strong>
             </p>
             <p className={auditStyles.description}>
               {detail.actorNickname || detail.actorUsername || t('system')} ·{' '}
@@ -410,7 +422,7 @@ export function AuditHistory({ entityType, entityId }: { entityType?: string; en
             <div className={auditStyles.changes}>
               {fields.map((field) => (
                 <div key={field} className={auditStyles.change}>
-                  <strong>{t.has(`fields.${field}`) ? t(`fields.${field}`) : field}</strong>
+                  <strong>{fieldLabel(field)}</strong>
                   {field === 'passwordChanged' ? (
                     <p>{t('passwordEvent')}</p>
                   ) : [
@@ -420,6 +432,7 @@ export function AuditHistory({ entityType, entityId }: { entityType?: string; en
                       'warnings',
                       'quoteSnapshot',
                       'purchaseUnitInputs',
+                      'basis',
                     ].includes(field) ? (
                     <p>{t('contentChanged')}</p>
                   ) : (

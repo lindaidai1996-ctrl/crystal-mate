@@ -1,5 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import { calculateScheme, parseFormula, type Variables } from '@/lib/price-schemes/formula';
+import { buildRuleFormula, readRuleFormula } from '@/lib/price-schemes/formula-rules';
 import { priceContext } from '@/lib/price-schemes/variables';
 const values: Variables = { cost: '100', costWithLabor: '120', quote: '180', direct: '200' };
 describe('price scheme formula evaluation', () => {
@@ -60,6 +61,41 @@ describe('price scheme formula evaluation', () => {
     expect(calculateScheme('quote', 'CENT', values, ['cost', 'direct']).error).toBe(
       'NOT_APPLICABLE',
     );
+  });
+});
+
+describe('price scheme formula builder', () => {
+  it.each([
+    ['base', '', 20000],
+    ['markup', '5', 21000],
+    ['discount', '5', 19000],
+    ['surcharge', '5', 20500],
+    ['reduction', '5', 19500],
+    ['multiplier', '.5', 10000],
+    ['fee', '5', 21053],
+  ] as const)('round-trips the %s rule without changing the result', (rule, amount, cents) => {
+    const formula = buildRuleFormula({ base: 'direct', rule, amount });
+    const parsed = readRuleFormula(formula);
+    expect(parsed?.rule).toBe(rule);
+    expect(buildRuleFormula(parsed!)).toBe(formula);
+    expect(calculateScheme(formula, 'CENT', values).amountCents).toBe(cents);
+  });
+
+  it('reads supported historical syntax and leaves custom formulas to the manual editor', () => {
+    expect(readRuleFormula('直售价 ÷ （1 − 5%）')).toEqual({
+      base: 'direct',
+      rule: 'fee',
+      amount: '5',
+    });
+    expect(readRuleFormula('direct / 0.95 + cost')).toBeNull();
+    expect(readRuleFormula('di rect')).toBeNull();
+  });
+
+  it('keeps incomplete and invalid numeric rules out of the formula field', () => {
+    expect(buildRuleFormula({ rule: 'base', amount: '' })).toBe('');
+    expect(buildRuleFormula({ base: 'direct', rule: 'fee', amount: '100' })).toBe('');
+    expect(buildRuleFormula({ base: 'direct', rule: 'discount', amount: '100.00000001' })).toBe('');
+    expect(buildRuleFormula({ base: 'direct', rule: 'surcharge', amount: '2e5' })).toBe('');
   });
 });
 const draft = {

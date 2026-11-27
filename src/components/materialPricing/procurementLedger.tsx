@@ -30,20 +30,17 @@ import type { ProcurementCatalog } from '@/lib/material-pricing/purchase-service
 import { SilverImportWorkspace } from './silverImportWorkspace';
 import ledgerStyles from './procurementLedger.module.css';
 
-export function ProcurementLedger({
-  initialGroupId,
-  onSaved,
-  standalone = false,
-}: {
-  initialGroupId?: string;
-  onSaved?: () => void;
-  standalone?: boolean;
-}) {
+export function ProcurementLedger({ initialGroupId }: { initialGroupId?: string }) {
   const t = useTranslations('silverProcurement'),
     common = useTranslations('common');
   const pricing = useTranslations('materialPricing');
   const { message, modal } = App.useApp();
-  const { groupId, selectGroup } = useMaterialPricingGroup(initialGroupId);
+  const {
+    selectedGroup,
+    selectGroup,
+    refreshGroups,
+    loading: groupsLoading,
+  } = useMaterialPricingGroup(initialGroupId);
   const privacy = usePrivacyMode();
   const [data, setData] = useState<ProcurementCatalog>({
     items: [],
@@ -55,14 +52,7 @@ export function ProcurementLedger({
   const [loading, setLoading] = useState(true),
     [error, setError] = useState(''),
     [revision, setRevision] = useState(0);
-  const [localGroup, setGroup] = useState(initialGroupId ?? '');
-  const group = standalone
-    ? (data.groups.find((item) => item.id === groupId)?.id ?? data.groups[0]?.id)
-    : localGroup;
-  const changeGroup = (value: string) => {
-    if (standalone) selectGroup(value);
-    else setGroup(value);
-  };
+  const group = selectedGroup?.id;
   const [supplier, setSupplier] = useState('');
   const [dates, setDates] = useState<DateRange>(null);
   const [aggregate, setAggregate] = useState<'none' | 'month' | 'distributor'>('none');
@@ -106,12 +96,12 @@ export function ProcurementLedger({
     setLoading(true);
     setRevision((value) => value + 1);
   };
-  const changed = () => {
+  const refreshGroupsAndPurchases = () => {
+    refreshGroups();
     refresh();
-    onSaved?.();
   };
   const scopedRows = useMemo(
-    () => filterProcurementRows(data.items, { groupId: group, dates }),
+    () => (group ? filterProcurementRows(data.items, { groupId: group, dates }) : []),
     [data.items, group, dates],
   );
   const filterSupplierOptions = useMemo(() => procurementSupplierOptions(scopedRows), [scopedRows]);
@@ -172,7 +162,7 @@ export function ProcurementLedger({
         }),
       });
       setEditor(undefined);
-      changed();
+      refresh();
       message.success(common('saved'));
     } catch (error) {
       message.error(errorText(error));
@@ -238,26 +228,19 @@ export function ProcurementLedger({
   const summaries = aggregate === 'none' ? [] : summarizeProcurement(rows, aggregate);
   return (
     <div className={ledgerStyles.workspace}>
-      {standalone && (
-        <div className="page-heading">
-          <div>
-            <h1>{pricing('title')}</h1>
-            <p className={ledgerStyles.muted}>{t('subtitle')}</p>
-          </div>
+      <div className="page-heading">
+        <div>
+          <h1>{pricing('title')}</h1>
+          <p className={ledgerStyles.muted}>{t('subtitle')}</p>
         </div>
-      )}
-      <MaterialPricingGroupSwitcher
-        groups={data.groups}
-        selected={group}
-        loading={loading}
-        onChange={changeGroup}
-      />
-      {standalone && <MaterialPricingNavigation active="purchases" groupId={group} />}
+      </div>
+      <MaterialPricingGroupSwitcher selected={group} onChange={selectGroup} />
+      <MaterialPricingNavigation active="purchases" groupId={group} />
       <div className={ledgerStyles.toolbar}>
         <Button
           type="primary"
           icon={<PlusOutlined />}
-          disabled={privacy || !data.materials.length}
+          disabled={privacy || !group || !data.materials.length}
           onClick={() =>
             setEditor({
               draft: {
@@ -268,8 +251,7 @@ export function ProcurementLedger({
                 lines: [
                   {
                     materialId:
-                      data.materials.find((item) => !group || item.pricingGroupId === group)?.id ??
-                      '',
+                      data.materials.find((item) => item.pricingGroupId === group)?.id ?? '',
                     weight: '',
                     quote: null,
                     amount: '',
@@ -285,7 +267,7 @@ export function ProcurementLedger({
         <Button icon={<UploadOutlined />} onClick={() => setImportOpen(true)}>
           {t('import')}
         </Button>
-        <Button icon={<ReloadOutlined />} loading={loading} onClick={refresh}>
+        <Button icon={<ReloadOutlined />} loading={loading} onClick={refreshGroupsAndPurchases}>
           {t('refresh')}
         </Button>
         <Link href="/admin/materials">{t('manageMaterials')}</Link>
@@ -325,7 +307,6 @@ export function ProcurementLedger({
         />
         <Button
           onClick={() => {
-            if (!standalone) changeGroup('');
             setSupplier('');
             setDates(null);
           }}
@@ -338,7 +319,7 @@ export function ProcurementLedger({
           <Table
             size="small"
             rowKey="id"
-            loading={loading}
+            loading={loading || (groupsLoading && !group)}
             scroll={{ x: 1150 }}
             dataSource={rows}
             columns={columns}
@@ -348,7 +329,7 @@ export function ProcurementLedger({
           <Table
             size="small"
             rowKey="key"
-            loading={loading}
+            loading={loading || (groupsLoading && !group)}
             scroll={{ x: 550 }}
             dataSource={summaries}
             columns={[
@@ -580,7 +561,7 @@ export function ProcurementLedger({
       >
         <SilverImportWorkspace
           catalog={data}
-          onChanged={changed}
+          onChanged={refreshGroupsAndPurchases}
           onCatalogRefresh={refresh}
           onDirtyChange={setImportDirty}
           onBackgroundClose={() => setImportOpen(false)}

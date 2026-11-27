@@ -97,3 +97,22 @@ export type AuditPage = {
   actors: ActorSnapshot[];
   references: Record<string, string>;
 };
+
+export function auditReferenceLabel(references: AuditPage['references'], id: unknown) {
+  if (typeof id !== 'string' || !Object.hasOwn(references, id)) return undefined;
+  const label = references[id];
+  return label && label !== id ? label : undefined;
+}
+
+export function auditObjectLabel(entry: AuditEntry, references: AuditPage['references']) {
+  if (entry.entityLabel && entry.entityLabel !== entry.entityId) return entry.entityLabel;
+  const snapshot = entry.after ?? entry.before;
+  const label = (id: unknown) => auditReferenceLabel(references, id);
+  if (entry.entityType === 'ProductSchemePrice') {
+    const names = [label(snapshot?.productId), label(snapshot?.schemeId)].filter(Boolean);
+    if (names.length) return names.join(' · ');
+  }
+  if (entry.entityType === 'PriceSchemeRevision') return label(snapshot?.schemeId);
+  if (entry.entityType === 'MaterialPricingPublication') return label(snapshot?.groupId);
+  return label(entry.rootId);
+}

@@ -34,7 +34,12 @@ export function ProcurementAnalyticsPage({ initialGroupId }: { initialGroupId?: 
   const ledger = useTranslations('silverProcurement');
   const pricing = useTranslations('materialPricing');
   const common = useTranslations('common');
-  const { groupId, selectGroup: changeGroup } = useMaterialPricingGroup(initialGroupId);
+  const {
+    selectedGroup,
+    selectGroup,
+    refreshGroups,
+    loading: groupsLoading,
+  } = useMaterialPricingGroup(initialGroupId);
   const privacy = usePrivacyMode();
   const [data, setData] = useState<ProcurementCatalog>();
   const [loading, setLoading] = useState(true),
@@ -46,8 +51,9 @@ export function ProcurementAnalyticsPage({ initialGroupId }: { initialGroupId?: 
   const [metric, setMetric] = useState<TrendMetric>('weight');
   const [shareMetric, setShareMetric] = useState<'weight' | 'amount'>('weight');
   const [priceMetric, setPriceMetric] = useState<PriceMetric>('actualPrice');
-  const group = data?.groups.find((item) => item.id === groupId)?.id ?? data?.groups[0]?.id;
+  const group = selectedGroup?.id;
   const refresh = () => {
+    refreshGroups();
     setLoading(true);
     setRevision((value) => value + 1);
   };
@@ -78,7 +84,7 @@ export function ProcurementAnalyticsPage({ initialGroupId }: { initialGroupId?: 
     return () => controller.abort();
   }, [revision, ledger, common]);
   const scoped = useMemo(
-    () => filterProcurementRows(data?.items ?? [], { groupId: group, dates }),
+    () => (group ? filterProcurementRows(data?.items ?? [], { groupId: group, dates }) : []),
     [data, group, dates],
   );
   const suppliers = useMemo(() => procurementSupplierOptions(scoped), [scoped]);
@@ -123,12 +129,7 @@ export function ProcurementAnalyticsPage({ initialGroupId }: { initialGroupId?: 
           {ledger('refresh')}
         </Button>
       </div>
-      <MaterialPricingGroupSwitcher
-        groups={data?.groups ?? []}
-        selected={group}
-        loading={loading}
-        onChange={changeGroup}
-      />
+      <MaterialPricingGroupSwitcher selected={group} onChange={selectGroup} />
       <MaterialPricingNavigation active="analytics" groupId={group} />
       <div className={analysisStyles.filters}>
         <Select
@@ -165,7 +166,7 @@ export function ProcurementAnalyticsPage({ initialGroupId }: { initialGroupId?: 
           message={error}
           action={<Button onClick={refresh}>{ledger('refresh')}</Button>}
         />
-      ) : loading ? (
+      ) : loading || (groupsLoading && !group) ? (
         <div className={analysisStyles.loading}>
           <Spin />
         </div>

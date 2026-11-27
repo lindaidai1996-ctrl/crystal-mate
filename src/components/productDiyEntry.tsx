@@ -9,9 +9,11 @@ import diyStyles from './productDiyEntry.module.css';
 export function ProductDiyEntry({
   product,
   onOpen,
+  className,
 }: {
   product: Product;
   onOpen: (product: Product) => void;
+  className?: string;
 }) {
   const t = useTranslations('productSources');
   const locale = useLocale();
@@ -21,7 +23,7 @@ export function ProductDiyEntry({
   return (
     <button
       type="button"
-      className={diyStyles.entry}
+      className={className ? `${diyStyles.entry} ${className}` : diyStyles.entry}
       aria-label={t('openDiyFor', { name: product.name })}
       onClick={() => onOpen(product)}
     >

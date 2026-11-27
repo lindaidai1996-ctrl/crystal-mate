@@ -44,22 +44,37 @@
 .title {
   margin-bottom: 16px;
 }
-.title h2 {
-  margin: 0 0 6px;
-}
 .groupSummary {
   display: flex;
+  min-width: 0;
   flex-wrap: wrap;
   align-items: center;
   gap: 8px 12px;
-  margin-bottom: 6px;
 }
 .groupSummary h2 {
   margin: 0;
   overflow-wrap: anywhere;
 }
-.title p {
-  margin: 0;
+.silverQuote {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px 14px;
+  margin-bottom: 16px;
+  padding: 10px 14px;
+  border: 1px solid var(--ant-color-border-secondary, #eff3ed);
+  border-radius: 8px;
+  background: var(--ant-color-fill-alter, #eff3ed);
+}
+.silverQuotePrice {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 4px;
+  white-space: nowrap;
+}
+.silverQuotePrice strong {
+  font-size: 18px;
+  font-variant-numeric: tabular-nums;
 }
 .metrics {
   display: grid;

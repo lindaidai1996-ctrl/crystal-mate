@@ -34,11 +34,8 @@ import { MaterialPricingGroupSummary } from './materialPricingGroupSummary';
 import { MaterialPricingGroupSwitcher } from './materialPricingGroupSwitcher';
 import { MaterialPricingSkeleton } from './materialPricingSkeleton';
 import { MaterialPricingMetric, MaterialPricingMetrics } from './materialPricingMetrics';
+import { MaterialPricingSilverQuote } from './materialPricingSilverQuote';
 
-type GroupList = {
-  items: PricingGroup[];
-  materials: { id: string; name: string; pricingGroupId: string | null }[];
-};
 const presets = ['S925亮银', '清迈银', '精工银'];
 const money = (amount: string | null | undefined) =>
   amount == null ? '—' : `¥${formatAmount(amount)}`;
@@ -53,10 +50,15 @@ export function MaterialPricingPage({
   const t = useTranslations('materialPricing');
   const common = useTranslations('common');
   const locale = useLocale();
-  const { groupId, selectGroup: updateGroup } = useMaterialPricingGroup(initialGroupId);
+  const {
+    data,
+    loading,
+    failed,
+    selectedGroup,
+    selectGroup: updateGroup,
+    refreshGroups,
+  } = useMaterialPricingGroup(initialGroupId);
   const { message } = App.useApp();
-  const [data, setData] = useState<GroupList>({ items: [], materials: [] });
-  const selectedGroup = data.items.find((item) => item.id === groupId) ?? data.items[0];
   const selected = selectedGroup?.id;
   const selectGroup = (id: string) => {
     setHistoryPage(1);
@@ -68,8 +70,6 @@ export function MaterialPricingPage({
     revision: number;
   }>();
   const [revision, setRevision] = useState(0);
-  const [loading, setLoading] = useState(true);
-  const [failed, setFailed] = useState(false);
   const [detailFailedKey, setDetailFailedKey] = useState('');
   const detailKey = `${selected ?? ''}:${revision}`;
   const detail =
@@ -98,30 +98,12 @@ export function MaterialPricingPage({
     detailLoading ||
     (view === 'history' && !!detail && loadedHistory.key !== historyKey && !historyFailed);
   const publishAndEnable = !!detail && !detail.group.publication;
+  const priceLabel = t(publishAndEnable ? 'firstPublishPrice' : 'executionPrice');
   const errorText = useCallback(
     (error: unknown) =>
       common(`errors.${error instanceof ClientApiError ? error.code : 'SERVER_ERROR'}` as never),
     [common],
   );
-  useEffect(() => {
-    const controller = new AbortController();
-    apiFetch<GroupList>('/api/material-pricing-groups', { signal: controller.signal })
-      .then((result) => {
-        if (controller.signal.aborted) return;
-        setData(result);
-        setFailed(false);
-      })
-      .catch((error) => {
-        if (!controller.signal.aborted) {
-          setFailed(true);
-          message.error(errorText(error));
-        }
-      })
-      .finally(() => {
-        if (!controller.signal.aborted) setLoading(false);
-      });
-    return () => controller.abort();
-  }, [revision, errorText, message]);
   useEffect(() => {
     if (!selected) return;
     const controller = new AbortController();
@@ -161,7 +143,7 @@ export function MaterialPricingPage({
     return () => controller.abort();
   }, [selected, revision, historyPage, view]);
   const refresh = () => {
-    setLoading(true);
+    refreshGroups();
     setRevision((value) => value + 1);
   };
   const openEditor = (group?: PricingGroup, name = '') =>
@@ -284,22 +266,9 @@ export function MaterialPricingPage({
           </Button>
         </div>
       </div>
-      {failed && (
-        <Alert
-          type="error"
-          showIcon
-          message={t('loadError')}
-          action={<Button onClick={refresh}>{t('refresh')}</Button>}
-        />
-      )}
-      <MaterialPricingGroupSwitcher
-        groups={data.items}
-        selected={selected}
-        loading={loading}
-        onChange={selectGroup}
-      />
+      <MaterialPricingGroupSwitcher selected={selected} onChange={selectGroup} />
       <MaterialPricingNavigation active={view} groupId={selected} />
-      {!loading && data.items.length === 0 && (
+      {!loading && !failed && data.items.length === 0 && (
         <div className={pricingStyles.actions}>
           <span className={pricingStyles.help}>{t('presets')}</span>
           {presets.map((name) => (
@@ -314,14 +283,14 @@ export function MaterialPricingPage({
           {selectedGroup && (
             <MaterialPricingGroupSummary
               group={detail?.group ?? selectedGroup}
-              showPrice={view === 'overview'}
               onConfigure={() => openEditor(detail?.group ?? selectedGroup)}
             />
           )}
+          {view === 'overview' && <MaterialPricingSilverQuote />}
           {contentLoading ? (
             <MaterialPricingSkeleton view={view} label={common('loading')} />
           ) : !detail ? (
-            <Empty description={t(selected ? 'loadError' : 'empty')} />
+            <Empty description={t(selected || failed ? 'loadError' : 'empty')} />
           ) : (
             <>
               {view === 'overview' && (
@@ -340,9 +309,9 @@ export function MaterialPricingPage({
                   <MaterialPricingMetrics preview={detail.preview} />
                   <div className={pricingStyles.publish}>
                     <label>
-                      <span>{t('pendingPrice')}</span>
+                      <span>{priceLabel}</span>
                       <InputNumber<string>
-                        aria-label={t('pendingPrice')}
+                        aria-label={priceLabel}
                         stringMode
                         min="0"
                         max="9999999999.99"

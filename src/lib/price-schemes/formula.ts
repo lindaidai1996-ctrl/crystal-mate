@@ -46,17 +46,20 @@ function decimal(value: string): Fraction {
   const [whole, part = ''] = value.split('.');
   return fraction(BigInt(whole + part), BigInt(10) ** BigInt(part.length));
 }
-export function parseFormula(formula: string) {
-  if (!formula.trim() || formula.length > 1000) fail('SYNTAX');
+export function normalizeFormula(formula: string) {
   let text = formula;
   for (const [label, key] of Object.entries(aliases)) text = text.replaceAll(label, key);
-  text = text
+  return text
     .replaceAll('×', '*')
     .replaceAll('÷', '/')
     .replaceAll('−', '-')
     .replaceAll('＋', '+')
     .replaceAll('（', '(')
     .replaceAll('）', ')');
+}
+export function parseFormula(formula: string) {
+  if (!formula.trim() || formula.length > 1000) fail('SYNTAX');
+  const text = normalizeFormula(formula);
   const tokens = text.match(/[A-Za-z]+|\d+(?:\.\d+)?|[^\s]/g) ?? [];
   if (tokens.length > 128) fail('SYNTAX');
   let cursor = 0;

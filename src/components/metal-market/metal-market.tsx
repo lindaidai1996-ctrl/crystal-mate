@@ -7,6 +7,7 @@ import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { DateRangeFilter } from '@/components/date-range-filter';
 import {
   isMarketDate,
+  MARKET_QUOTE_INTERVAL,
   MARKET_REFRESH_COOLDOWN,
   marketMetals,
   type MarketMetal,
@@ -16,29 +17,10 @@ import {
   type MetalHistory,
   type MetalQuote,
 } from '@/lib/metal-market';
+import { getMarket, MarketRequestError } from '@/lib/metal-market-client';
 import { getMarketCopy } from './copy';
 import { MetalChart } from './metal-chart';
 import marketStyles from './metal-market.module.css';
-
-class MarketRequestError extends Error {
-  constructor(public retryAfter: number) {
-    super('RATE_LIMITED');
-  }
-}
-
-async function getMarket<T>(query: string, signal: AbortSignal): Promise<T> {
-  const response = await fetch(`/api/public/metal-price?${query}`, {
-    signal,
-    cache: 'no-store',
-    credentials: 'omit',
-  });
-  if (response.status === 429) {
-    const seconds = Number(response.headers.get('Retry-After'));
-    throw new MarketRequestError(Number.isFinite(seconds) && seconds > 0 ? seconds : 60);
-  }
-  if (!response.ok) throw new Error('MARKET_UNAVAILABLE');
-  return response.json();
-}
 
 export function MetalMarket({ today, initialMetal }: { today: string; initialMetal: MarketMetal }) {
   const [metal, setMetal] = useState(initialMetal);
@@ -180,7 +162,7 @@ function MetalMarketView({
     const visibleRefresh = () => {
       if (!document.hidden) void refresh();
     };
-    const timer = window.setInterval(visibleRefresh, 30_000);
+    const timer = window.setInterval(visibleRefresh, MARKET_QUOTE_INTERVAL);
     document.addEventListener('visibilitychange', visibleRefresh);
     return () => {
       active = false;

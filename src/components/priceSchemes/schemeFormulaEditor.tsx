@@ -1,27 +1,48 @@
 'use client';
-import { Alert, Button, Input, InputNumber, Select, Switch } from 'antd';
+import { Alert, Button, Collapse, Input, InputNumber, Select, Switch, Tabs } from 'antd';
 import { useEffect, useRef, useState } from 'react';
 import type { TextAreaRef } from 'antd/es/input/TextArea';
 import { useTranslations } from 'next-intl';
 import { apiFetch } from '@/lib/client-api';
 import type { ProductPage } from '@/lib/client-types';
 import { calculateScheme, parseFormula, variables } from '@/lib/price-schemes/formula';
+import { buildRuleFormula, emptyRule, readRuleFormula } from '@/lib/price-schemes/formula-rules';
 import type { PriceContext, SchemeInput } from '@/lib/price-schemes/contracts';
+import { SchemeFormulaAssistant } from './schemeFormulaAssistant';
+import { SchemeFormulaBuilder } from './schemeFormulaBuilder';
+import { SchemeFormulaExample } from './schemeFormulaExample';
 import css from './priceSchemes.module.css';
+
+type EditorMode = 'guided' | 'assistant' | 'manual';
+const previewInput: SchemeInput = {
+  name: 'preview',
+  formula: 'direct',
+  rounding: 'CENT',
+  common: false,
+  position: 0,
+};
+
 export function SchemeFormulaEditor({
   value,
+  disabled = false,
   onChange,
 }: {
   value: SchemeInput;
+  disabled?: boolean;
   onChange: (value: SchemeInput) => void;
 }) {
   const t = useTranslations('priceSchemes');
   const formula = useRef<TextAreaRef>(null);
+  const [mode, setMode] = useState<EditorMode>(() =>
+    readRuleFormula(value.formula) ? 'guided' : 'manual',
+  );
+  const [rule, setRule] = useState(() => readRuleFormula(value.formula) ?? emptyRule);
   const [query, setQuery] = useState('');
   const [options, setOptions] = useState<Array<{ value: string; label: string }>>([]);
   const [productId, setProductId] = useState<string>();
   const [context, setContext] = useState<PriceContext>();
-  const [failed, setFailed] = useState(false);
+  const [searchFailed, setSearchFailed] = useState(false);
+  const [contextFailed, setContextFailed] = useState(false);
   const [loading, setLoading] = useState(false);
   useEffect(() => {
     const controller = new AbortController();
@@ -31,13 +52,14 @@ export function SchemeFormulaEditor({
         signal: controller.signal,
       })
         .then((page) => {
+          if (controller.signal.aborted) return;
           setOptions(
             page.items.map((item) => ({ value: item.id, label: `${item.name} · ${item.code}` })),
           );
-          setFailed(false);
+          setSearchFailed(false);
         })
         .catch(() => {
-          if (!controller.signal.aborted) setFailed(true);
+          if (!controller.signal.aborted) setSearchFailed(true);
         })
         .finally(() => {
           if (!controller.signal.aborted) setLoading(false);
@@ -55,21 +77,15 @@ export function SchemeFormulaEditor({
     apiFetch<{ context: PriceContext }>('/api/price-schemes/evaluate', {
       method: 'POST',
       signal: controller.signal,
-      body: JSON.stringify({
-        productId,
-        input: { ...value, name: value.name || 'preview', formula: 'direct' },
-      }),
+      body: JSON.stringify({ productId, input: previewInput }),
     })
       .then((result) => {
-        setContext(result.context);
-        setFailed(false);
+        if (!controller.signal.aborted) setContext(result.context);
       })
       .catch(() => {
-        if (!controller.signal.aborted) setFailed(true);
+        if (!controller.signal.aborted) setContextFailed(true);
       });
     return () => controller.abort();
-    // Variable values depend on the chosen product, not formula keystrokes.
-    // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [productId]);
   let syntax = false;
   try {
@@ -85,10 +101,10 @@ export function SchemeFormulaEditor({
     const input = formula.current?.resizableTextArea?.textArea;
     const start = input?.selectionStart ?? value.formula.length,
       end = input?.selectionEnd ?? start;
-    onChange({
-      ...value,
-      formula: value.formula.slice(0, start) + text + value.formula.slice(end),
-    });
+    const updated = value.formula.slice(0, start) + text + value.formula.slice(end);
+    if (updated.length > 1000) return;
+    setRule(readRuleFormula(updated) ?? emptyRule);
+    onChange({ ...value, formula: updated });
     requestAnimationFrame(() => {
       input?.focus();
       input?.setSelectionRange(start + text.length, start + text.length);
@@ -96,40 +112,142 @@ export function SchemeFormulaEditor({
   }
   return (
     <div className={css.stack}>
-      <label>
+      <label className={css.label}>
         {t('name')}
         <Input
           value={value.name}
           maxLength={60}
+          disabled={disabled}
           onChange={(event) => onChange({ ...value, name: event.target.value })}
         />
       </label>
-      <div className={css.variables}>
-        {variables.map((key) => (
-          <Button key={key} size="small" onClick={() => insert(` ${key} `)}>
-            {t(key)}
-          </Button>
-        ))}
-      </div>
-      <p className={css.muted}>{t('variableHelp')}</p>
-      <label>
-        {t('formula')}
-        <Input.TextArea
-          ref={formula}
-          aria-label={t('formula')}
-          value={value.formula}
-          maxLength={1000}
-          autoSize={{ minRows: 3, maxRows: 8 }}
-          onChange={(event) => onChange({ ...value, formula: event.target.value })}
+      <section className={css.formulaWorkspace} aria-label={t('formula')}>
+        <Tabs
+          aria-label={t('formulaMode')}
+          activeKey={mode}
+          tabBarGutter={20}
+          onChange={(key) => setMode(key as EditorMode)}
+          items={[
+            {
+              key: 'guided',
+              label: t('guidedMode'),
+              disabled,
+              children: (
+                <SchemeFormulaBuilder
+                  draft={rule}
+                  customFormula={readRuleFormula(value.formula) === null}
+                  disabled={disabled}
+                  onChange={(draft) => {
+                    setRule(draft);
+                    onChange({ ...value, formula: buildRuleFormula(draft) });
+                  }}
+                />
+              ),
+            },
+            {
+              key: 'assistant',
+              label: t('aiMode'),
+              disabled,
+              children: (
+                <SchemeFormulaAssistant
+                  formula={value.formula}
+                  rounding={value.rounding}
+                  disabled={disabled}
+                  onApply={(draft) => {
+                    const guided = readRuleFormula(draft.formula);
+                    setRule(guided ?? emptyRule);
+                    onChange({
+                      ...value,
+                      formula: draft.formula,
+                      rounding: draft.rounding ?? value.rounding,
+                    });
+                    setMode(guided ? 'guided' : 'manual');
+                  }}
+                />
+              ),
+            },
+            {
+              key: 'manual',
+              label: t('manualMode'),
+              disabled,
+              children: (
+                <div className={css.stack}>
+                  <div className={css.variables}>
+                    {variables.map((key) => (
+                      <Button
+                        key={key}
+                        size="small"
+                        disabled={disabled}
+                        onClick={() => insert(` ${key} `)}
+                      >
+                        {t(key)}
+                      </Button>
+                    ))}
+                  </div>
+                  <label className={css.label}>
+                    {t('formula')}
+                    <Input.TextArea
+                      ref={formula}
+                      disabled={disabled}
+                      value={value.formula}
+                      maxLength={1000}
+                      autoSize={{ minRows: 2, maxRows: 8 }}
+                      onChange={(event) => {
+                        const updated = event.target.value;
+                        setRule(readRuleFormula(updated) ?? emptyRule);
+                        onChange({ ...value, formula: updated });
+                      }}
+                    />
+                  </label>
+                  <p className={css.muted}>{t('formulaHelp')}</p>
+                </div>
+              ),
+            },
+          ]}
         />
-      </label>
-      <p className={css.muted}>{t('formulaHelp')}</p>
-      {!syntax && <Alert type="warning" message={t('SYNTAX')} />}
-      <label>
+        <Collapse
+          size="small"
+          items={[
+            {
+              key: 'variables',
+              label: t('variableGuide'),
+              children: (
+                <dl className={css.variableGuide}>
+                  {variables.map((key) => (
+                    <div key={key}>
+                      <dt>
+                        {t(key)} <code>{key}</code>
+                      </dt>
+                      <dd>{t(`variableDescriptions.${key}`)}</dd>
+                    </div>
+                  ))}
+                </dl>
+              ),
+            },
+          ]}
+        />
+        {syntax ? (
+          <div className={css.formulaSummary} aria-live="polite">
+            {mode !== 'manual' && (
+              <div className={css.formulaValue}>
+                <span>{t('currentFormula')}</span>
+                <code className={css.formula}>{value.formula}</code>
+              </div>
+            )}
+            {mode !== 'assistant' && (
+              <SchemeFormulaExample formula={value.formula} rounding={value.rounding} />
+            )}
+          </div>
+        ) : (
+          !!value.formula.trim() && <Alert type="warning" message={t('SYNTAX')} />
+        )}
+      </section>
+      <label className={css.label}>
         {t('rounding')}
         <Select
+          aria-label={t('rounding')}
           value={value.rounding}
-          style={{ width: '100%' }}
+          disabled={disabled}
           onChange={(rounding) => onChange({ ...value, rounding })}
           options={(['CENT', 'YUAN_UP', 'TEN_UP'] as const).map((key) => ({
             value: key,
@@ -140,11 +258,16 @@ export function SchemeFormulaEditor({
       <div className={css.heading}>
         <label>
           {t('common')}{' '}
-          <Switch checked={value.common} onChange={(common) => onChange({ ...value, common })} />
+          <Switch
+            disabled={disabled}
+            checked={value.common}
+            onChange={(common) => onChange({ ...value, common })}
+          />
         </label>
         <label>
           {t('position')}{' '}
           <InputNumber
+            disabled={disabled}
             min={0}
             max={9999}
             precision={0}
@@ -158,6 +281,7 @@ export function SchemeFormulaEditor({
         <strong>{t('trial')}</strong>
         <Select
           aria-label={t('chooseProduct')}
+          disabled={disabled}
           placeholder={t('chooseProduct')}
           showSearch
           filterOption={false}
@@ -167,10 +291,11 @@ export function SchemeFormulaEditor({
           options={options}
           onChange={(id) => {
             setContext(undefined);
+            setContextFailed(false);
             setProductId(id);
           }}
         />
-        {failed && <Alert type="error" message={t('loadFailed')} />}
+        {(searchFailed || contextFailed) && <Alert type="error" message={t('loadFailed')} />}
         {context && (
           <>
             <div className={css.stats}>

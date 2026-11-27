@@ -19,6 +19,7 @@
   font-size: 13px;
   margin: 0;
   overflow-wrap: anywhere;
+  text-wrap: pretty;
 }
 .row {
   display: grid;
@@ -98,10 +99,129 @@
 }
 .preview {
   padding: 16px;
-  background: var(--surface-subtle, #f8f9fb);
+  background: var(--ant-color-fill-quaternary);
   border-radius: 8px;
   display: grid;
   gap: 12px;
+}
+.formulaWorkspace {
+  display: grid;
+  gap: 14px;
+  min-width: 0;
+  padding: 14px;
+  border: 1px solid var(--ant-color-border-secondary);
+  border-radius: 8px;
+}
+.variableGuide {
+  display: grid;
+  gap: 12px;
+  margin: 0;
+}
+.variableGuide dt {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 4px 8px;
+  font-weight: 600;
+}
+.variableGuide code {
+  color: var(--ant-color-primary-text);
+  font-weight: 400;
+}
+.variableGuide dd {
+  margin: 3px 0 0;
+  color: var(--ant-color-text-secondary);
+  text-wrap: pretty;
+}
+.ruleFields {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 10px;
+}
+.ruleFields:has(> :last-child:nth-child(2)) {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+.formulaSummary,
+.assistantMessage {
+  display: grid;
+  gap: 8px;
+  min-width: 0;
+  padding: 10px 12px;
+  border-radius: 8px;
+  background: var(--ant-color-fill-quaternary);
+}
+.formulaValue,
+.example {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 4px 14px;
+}
+.formulaValue > span,
+.example > span {
+  font-size: 13px;
+  color: var(--ant-color-text-secondary);
+}
+.sampleValue {
+  display: inline-block;
+  margin-inline-start: 8px;
+}
+.example strong {
+  color: var(--ant-color-primary-text);
+}
+.aiHeader,
+.composer {
+  display: flex;
+  align-items: start;
+  justify-content: space-between;
+  gap: 8px;
+}
+.aiHeader :global(.ant-btn) {
+  flex-shrink: 0;
+}
+.composer {
+  align-items: end;
+}
+.composer :global(.ant-input) {
+  min-width: 0;
+}
+.conversation {
+  display: grid;
+  gap: 12px;
+  max-height: 390px;
+  overflow: auto;
+  overscroll-behavior: contain;
+  padding-inline-end: 4px;
+}
+.userMessage {
+  justify-self: end;
+  max-width: 90%;
+  padding: 8px 12px;
+  border-radius: 8px;
+  background: var(--ant-color-primary-bg);
+  color: var(--ant-color-primary-text);
+}
+.assistantMessage p,
+.userMessage {
+  margin: 0;
+  overflow-wrap: anywhere;
+  white-space: pre-wrap;
+  text-wrap: pretty;
+}
+.thinking {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.assistantMessage :global(.ant-btn) {
+  justify-self: start;
+  max-width: 100%;
+  height: auto;
+  min-height: 32px;
+  padding-block: 5px;
+  white-space: normal;
+  overflow-wrap: anywhere;
 }
 .stats {
   display: flex;
@@ -114,6 +234,22 @@
   overflow-x: auto;
 }
 @media (max-width: 600px) {
+  .ruleFields,
+  .ruleFields:has(> :last-child:nth-child(2)) {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .formulaWorkspace {
+    padding: 10px;
+  }
+  .assistantMessage :global(.ant-btn) {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 44px;
+  }
+  .conversation {
+    max-height: 45dvh;
+  }
   .row {
     grid-template-columns: minmax(0, 1fr) minmax(125px, 1fr);
     gap: 8px;

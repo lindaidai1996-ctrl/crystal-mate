@@ -70,6 +70,7 @@ import categoryStyles from './categoryFilter.module.css';
 import catalogStyles from './productCatalog.module.css';
 import { BatchComparisonButton } from '@/components/batchComparison/batchComparisonButton';
 import { ProductGallery } from './productGallery';
+import galleryStyles from './productGallery.module.css';
 import { CatalogNote } from './catalogNote';
 import { underlinedTheme } from '@/lib/ui-theme';
 import { ProductListFilters } from './responsive/productListFilters';
@@ -1007,7 +1008,7 @@ export function ProductsPage({
               isCabochon
                 ? (item) => (
                     <>
-                      <dl className={catalogStyles.cardSpecifications}>
+                      <dl className={galleryStyles.specificationList}>
                         <div>
                           <dt>{t('setting')}</dt>
                           <dd>
@@ -1031,10 +1032,8 @@ export function ProductsPage({
                           </dd>
                         </div>
                       </dl>
-                      <div className={catalogStyles.cardMarketing}>
-                        <div className={catalogStyles.cardMarketingLabel}>
-                          {editor('marketing')}
-                        </div>
+                      <div className={galleryStyles.marketing}>
+                        <div className={galleryStyles.marketingLabel}>{editor('marketing')}</div>
                         <CabochonMarketingStatus
                           product={item}
                           pending={pendingMarketing}

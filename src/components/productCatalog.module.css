@@ -267,31 +267,6 @@
   text-wrap: pretty;
 }
 
-.cardSubheading {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 8px;
-  min-height: 24px;
-  margin-top: 6px;
-}
-
-.publication:global(.ant-tag) {
-  flex-shrink: 0;
-  margin: 0;
-  padding-inline: 6px;
-  background: var(--ant-color-fill-alter);
-  color: var(--ant-color-text-secondary);
-  font-size: 11px;
-}
-
-.code {
-  color: var(--ant-color-text-secondary);
-  font-size: 12px;
-  font-variant-numeric: tabular-nums;
-  overflow-wrap: anywhere;
-}
-
 .cardMeta {
   display: flex;
   flex-wrap: wrap;
@@ -306,148 +281,12 @@
   margin-bottom: 4px;
 }
 
-.cardBottom {
-  display: grid;
-  grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr);
-  align-items: start;
-  gap: 12px;
-  margin: auto 0 0;
-  padding: 12px;
-  border-radius: 8px;
-  background: var(--ant-color-fill-alter);
-}
-
-.cardMetric {
-  min-width: 0;
-}
-
-.cardMetric dt {
-  color: var(--ant-color-text-secondary);
-  font-size: 12px;
-  line-height: 20px;
-  text-wrap: pretty;
-}
-
-.cardMetric dd {
-  margin: 4px 0 0;
-  overflow-wrap: anywhere;
-}
-
-.money {
-  white-space: nowrap;
-  color: var(--ant-color-primary);
-  font-size: 16px;
-  font-weight: 600;
-  font-variant-numeric: tabular-nums;
-  line-height: 1.4;
-}
-
-.stock {
-  color: var(--ant-color-text);
-  font-size: 14px;
-  font-weight: 500;
-  font-variant-numeric: tabular-nums;
-  line-height: 1.4;
-}
-
-.cardFooter {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  justify-content: space-between;
-  gap: 4px 8px;
-  min-height: 44px;
-  margin-top: 8px;
-  padding-block: 6px;
-  border-top: 1px solid var(--ant-color-border-secondary);
-}
-
-.cardActions {
-  display: flex;
-  justify-content: flex-end;
-  margin-left: auto;
-}
-
 .standardActions {
   display: inline-flex;
   align-items: center;
   gap: 6px;
   flex-wrap: wrap;
   white-space: normal;
-}
-
-.cardBody > .cardActions {
-  margin-top: auto;
-  padding-block: 10px;
-}
-
-.cardActions :global(.row-actions) {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: flex-end;
-  white-space: normal;
-}
-
-.cardFooter .cardActions,
-.cardFooter .cardActions :global(.row-actions) {
-  width: 100%;
-}
-
-.cardFooter .cardActions :global(.row-actions) {
-  justify-content: flex-start;
-  gap: 4px;
-}
-
-.cardFooter .cardActions :global(.row-actions) > :last-child {
-  margin-inline-start: auto;
-}
-
-.cardSpecifications {
-  display: grid;
-  gap: 12px;
-  width: 100%;
-  margin: 0;
-}
-
-.cardSpecifications dt,
-.cardMarketingLabel {
-  color: var(--ant-color-text-secondary);
-  font-size: 12px;
-  line-height: 20px;
-}
-
-.cardSpecifications dd {
-  margin: 2px 0 0;
-  color: var(--ant-color-text);
-  font-size: 12px;
-  line-height: 1.6;
-  text-wrap: pretty;
-}
-
-.cardMarketing {
-  width: 100%;
-  margin-top: 4px;
-  padding-top: 10px;
-  border-top: 1px solid var(--ant-color-border-secondary);
-}
-
-.cardMarketingLabel {
-  margin-bottom: 8px;
-}
-
-.cardDetails {
-  display: flex;
-  flex-direction: column;
-  align-items: flex-start;
-  gap: 8px;
-  margin-block: 4px 12px;
-  color: var(--ant-color-text-secondary);
-  font-size: 12px;
-  overflow-wrap: anywhere;
-}
-
-.cardDetails > * {
-  max-width: 100%;
 }
 
 .pagination {
@@ -531,57 +370,9 @@
     min-height: 44px;
     line-height: 22px;
   }
-  .cardSubheading {
-    flex-wrap: wrap;
-    gap: 4px;
-    margin-top: 4px;
-  }
   .cardMeta {
     gap: 4px;
     margin-block: 6px;
-  }
-  .cardBottom {
-    grid-template-columns: minmax(0, 1fr);
-    gap: 6px;
-    padding: 8px;
-    margin-top: 8px;
-  }
-  .cardMetric {
-    display: flex;
-    flex-wrap: wrap;
-    align-items: baseline;
-    justify-content: space-between;
-    gap: 4px;
-  }
-  .cardMetric dd {
-    margin-top: 0;
-  }
-  .money {
-    font-size: 16px;
-  }
-  .stock {
-    font-size: 14px;
-  }
-  .cardActions,
-  .cardFooter {
-    min-width: 0;
-    flex-wrap: wrap;
-  }
-  .cardActions :global(.row-actions) {
-    display: flex;
-    flex-wrap: wrap;
-    white-space: normal;
-  }
-  .cardActions :global(.cabochon-row-actions) {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 0;
-  }
-  .cardActions :global(.ant-btn) {
-    min-height: 44px;
-    height: auto;
-    padding-inline: 6px;
-    white-space: normal;
   }
   .standardActions:global(.row-actions) {
     display: grid;
@@ -604,9 +395,6 @@
   }
   .standardActions :global(.ant-btn-icon) {
     display: none;
-  }
-  .cardFooter .standardActions:global(.row-actions) > :last-child {
-    margin-inline-start: 0;
   }
   .results {
     gap: 8px;

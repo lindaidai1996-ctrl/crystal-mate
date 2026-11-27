@@ -5,5 +5,5 @@ export default async function Page({
   searchParams: Promise<{ group?: string }>;
 }) {
   const { group } = await searchParams;
-  return <ProcurementLedger standalone initialGroupId={group} />;
+  return <ProcurementLedger initialGroupId={group} />;
 }
