@@ -16,7 +16,7 @@ import { useState } from 'react';
 import loginStyles from './loginForm.module.css';
 import { loginTheme } from '@/lib/ui-theme';
 
-export function LoginForm() {
+export function LoginForm({ weddingAdmin = false }: { weddingAdmin?: boolean }) {
   const t = useTranslations('login');
   const common = useTranslations('common');
   const locale = useLocale();
@@ -35,6 +35,7 @@ export function LoginForm() {
         redirect: false,
       });
       if (result?.error) setError(true);
+      else if (weddingAdmin) window.location.replace('/wedding/admin');
       else {
         router.replace('/admin/products', { locale });
         router.refresh();
@@ -72,7 +73,14 @@ export function LoginForm() {
             <Button
               type="text"
               icon={<GlobalOutlined />}
-              onClick={() => router.replace('/login', { locale: locale === 'zh' ? 'en' : 'zh' })}
+              onClick={() =>
+                router.replace(
+                  weddingAdmin
+                    ? { pathname: '/login', query: { next: 'wedding-admin' } }
+                    : '/login',
+                  { locale: locale === 'zh' ? 'en' : 'zh' },
+                )
+              }
             >
               {locale === 'zh' ? 'English' : '中文'}
             </Button>

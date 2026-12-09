@@ -24,7 +24,8 @@ const client =
   cached.productCardAsset &&
   cached.productCardBrandSettings &&
   cached.diyRecentMaterial &&
-  cached.diyRecentCabochon
+  cached.diyRecentCabochon &&
+  cached.weddingRsvp
     ? cached
     : new PrismaClient();
 if (cached && cached !== client) void cached.$disconnect().catch(() => {});

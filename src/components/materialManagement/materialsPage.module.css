@@ -82,12 +82,22 @@
   line-height: 1.6;
 }
 
-.batchName {
+.batchIdentity {
   flex: 1 1 auto;
   min-width: 0;
+}
+
+.batchName {
+  display: block;
   overflow: hidden;
   text-overflow: ellipsis;
   white-space: nowrap;
+}
+
+.batchDistributor {
+  color: var(--ant-color-text-secondary);
+  font-size: 12px;
+  overflow-wrap: anywhere;
 }
 
 .weightSummary {

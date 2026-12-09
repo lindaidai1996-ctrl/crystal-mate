@@ -20,3 +20,12 @@ public/uploads
 
 .next-audit-check
 .next-product-cards-check
+
+# Local wedding photo originals; publish generated WebP files only.
+wedding-picture/
+wedding-history/
+wedding-histroy-2/
+
+# Local wedding audio; production serves the configured music URL.
+/想见你想见你想见你.mp3
+/public/wedding/music-preview.mp3

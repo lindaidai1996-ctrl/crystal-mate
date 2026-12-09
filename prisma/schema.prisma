@@ -1001,3 +1001,25 @@ model ProductSchemePrice {
   @@unique([productId, schemeId])
   @@index([schemeId])
 }
+
+enum WeddingGuestSide {
+  GROOM
+  BRIDE
+}
+
+model WeddingRsvp {
+  id             String            @id @default(cuid())
+  name           String
+  normalizedName String            @unique
+  jiangxiGuests  Int?
+  hubeiGuests    Int?
+  notes          String            @default("")
+  adminNote      String            @default("")
+  guestSide      WeddingGuestSide?
+  editCodeHash   String
+  version        Int               @default(1)
+  createdAt      DateTime          @default(now())
+  updatedAt      DateTime          @updatedAt
+
+  @@index([updatedAt(sort: Desc), id])
+}

@@ -10,9 +10,9 @@
   padding: 0;
   border: 0;
   border-radius: 50%;
-  background: var(--ant-color-bg-container);
-  color: var(--ant-color-primary);
-  box-shadow: var(--ant-box-shadow-secondary);
+  background: var(--back-to-top-background, var(--ant-color-bg-container));
+  color: var(--back-to-top-accent, var(--ant-color-primary));
+  box-shadow: var(--back-to-top-shadow, var(--ant-box-shadow-secondary));
   font-size: 18px;
   cursor: pointer;
   -webkit-tap-highlight-color: transparent;
@@ -22,7 +22,7 @@
 }
 
 .button:hover {
-  background: var(--ant-color-primary-bg);
+  background: var(--back-to-top-hover, var(--ant-color-primary-bg));
 }
 
 .button:active {
@@ -30,7 +30,7 @@
 }
 
 .button:focus-visible {
-  outline: 2px solid var(--ant-color-primary);
+  outline: 2px solid currentColor;
   outline-offset: 4px;
 }
 
@@ -46,18 +46,12 @@
 }
 
 .track {
-  stroke: var(--ant-color-border-secondary);
+  stroke: var(--back-to-top-track, var(--ant-color-border-secondary));
 }
 
 .progress {
   stroke: currentColor;
   stroke-linecap: round;
-}
-
-@media (min-width: 768px) {
-  .button {
-    display: none;
-  }
 }
 
 @media (prefers-reduced-motion: reduce) {

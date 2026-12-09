@@ -1,0 +1,252 @@
+.timeline {
+  max-width: 1000px;
+  margin-inline: auto;
+  padding-bottom: clamp(24px, 5vw, 66px);
+}
+.intro {
+  margin-bottom: clamp(40px, 7vw, 82px);
+  text-align: center;
+}
+.intro h1 {
+  font-size: clamp(38px, 5.5vw, 70px);
+  line-height: 1.3;
+  letter-spacing: 0.06em;
+  scroll-margin-top: 92px;
+}
+.titleText {
+  display: block;
+}
+.intro nav {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0 clamp(5px, 2.7vw, 36px);
+  margin-top: 16px;
+}
+.intro nav a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 42px;
+  min-height: 44px;
+  color: var(--muted);
+  font:
+    400 18px Georgia,
+    serif;
+  text-decoration-color: var(--line);
+  text-underline-offset: 6px;
+}
+.intro nav a:hover {
+  color: var(--wedding-accent);
+  text-decoration-color: currentColor;
+}
+.chapter + .chapter {
+  margin-top: clamp(36px, 6vw, 72px);
+}
+.chapter > h2 {
+  color: var(--wedding-accent);
+  border-top: 1px solid var(--line);
+  padding-block: 15px 20px;
+  font:
+    400 clamp(42px, 6vw, 82px) / 1.12 Georgia,
+    serif;
+  letter-spacing: -0.055em;
+  scroll-margin-top: 92px;
+}
+.entries {
+  margin: 0 0 0 9px;
+  padding: 0;
+  list-style: none;
+  border-left: 1px solid var(--line);
+}
+.milestone {
+  position: relative;
+  display: grid;
+  grid-template-columns: minmax(190px, 0.73fr) minmax(0, 1.27fr);
+  align-items: start;
+  gap: clamp(26px, 5vw, 70px);
+  padding: 14px 0 clamp(38px, 6vw, 70px) clamp(22px, 3vw, 42px);
+}
+.milestone:last-child {
+  padding-bottom: 8px;
+}
+.milestone::before {
+  content: '';
+  position: absolute;
+  top: 27px;
+  left: -4px;
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--wedding-accent);
+}
+.copy:only-child {
+  grid-column: 1 / -1;
+  max-width: 38em;
+}
+.copy time {
+  display: block;
+  margin-bottom: 9px;
+  color: var(--wedding-accent);
+  font-size: 13px;
+  letter-spacing: 0.045em;
+  font-variant-numeric: tabular-nums;
+}
+.copy h3 {
+  margin: 0 0 13px;
+  color: var(--ink);
+  font: 400 clamp(25px, 3.2vw, 40px) / 1.4 var(--serif);
+  text-wrap: pretty;
+}
+.copy p {
+  font-size: 15px;
+  line-height: 1.95;
+  text-wrap: pretty;
+}
+.copy .note {
+  display: flex;
+  align-items: baseline;
+  gap: 0.8em;
+  width: fit-content;
+  margin-top: 15px;
+  padding-top: 9px;
+  border-top: 1px solid var(--line);
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.65;
+}
+.note span {
+  flex: none;
+  color: var(--wedding-accent);
+}
+.photos {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: start;
+  gap: 8px;
+}
+.photos figure {
+  margin: 0;
+  overflow: hidden;
+  background: var(--line);
+}
+.photos .fullPhoto {
+  grid-column: 1 / -1;
+  width: 100%;
+  max-height: 450px;
+  background: transparent;
+}
+.photos img {
+  height: auto;
+  aspect-ratio: 5 / 4;
+}
+.photos .openingPhoto {
+  aspect-ratio: 7 / 8;
+}
+.photos .fullPhoto img {
+  height: 100%;
+  aspect-ratio: auto;
+  object-fit: contain;
+  object-position: left center;
+  background-size: contain;
+  background-position: left center;
+  background-repeat: no-repeat;
+}
+@media (prefers-reduced-motion: no-preference) {
+  /* Keep the heading's scroll target stationary while its text enters. */
+  .entering .titleText,
+  .entering .intro nav,
+  .entering .chapter:first-of-type > h2,
+  .entering .chapter:first-of-type > .entries {
+    animation: storyEnter 560ms cubic-bezier(0.16, 1, 0.3, 1) backwards;
+  }
+  .entering .intro nav {
+    animation-delay: 70ms;
+  }
+  .entering .chapter:first-of-type > h2 {
+    animation-delay: 120ms;
+  }
+  .entering .chapter:first-of-type > .entries {
+    animation-delay: 160ms;
+  }
+  .copy > * {
+    --story-reveal-offset: 26px;
+    --story-reveal-duration: 720ms;
+    --story-reveal-easing: cubic-bezier(0.2, 0.65, 0.3, 1);
+  }
+  .copy h3 {
+    --story-reveal-offset: 34px;
+  }
+  .copy time + h3 {
+    --story-reveal-delay: 80ms;
+  }
+  .copy h3 + p {
+    --story-reveal-delay: 150ms;
+  }
+  .copy .note {
+    --story-reveal-delay: 260ms;
+  }
+  .photos figure {
+    --story-reveal-offset: 22px;
+    --story-reveal-duration: 740ms;
+    --story-reveal-delay: 45ms;
+  }
+  .photos figure:nth-child(even of :not(.fullPhoto)) {
+    --story-reveal-delay: 110ms;
+  }
+  .copy[data-story-reveal='pending'] > *,
+  .photos figure[data-story-reveal='pending'] {
+    opacity: 0;
+    transform: translateY(var(--story-reveal-offset));
+  }
+  .copy[data-story-reveal='visible'] > *,
+  .photos figure[data-story-reveal='visible'] {
+    transition-property: opacity, transform;
+    transition-duration: var(--story-reveal-duration);
+    transition-delay: var(--story-reveal-delay, 0ms);
+    transition-timing-function: var(--story-reveal-easing, cubic-bezier(0.22, 1, 0.36, 1));
+  }
+}
+@keyframes storyEnter {
+  from {
+    opacity: 0;
+    transform: perspective(900px) translateY(56px) rotateX(-12deg) scale(0.96);
+  }
+  to {
+    opacity: 1;
+    transform: perspective(900px) translateY(0) rotateX(0) scale(1);
+  }
+}
+@media (max-width: 720px) {
+  .intro {
+    margin-bottom: 42px;
+  }
+  .intro nav {
+    margin-top: 8px;
+  }
+  .chapter > h2 {
+    padding-block: 12px 10px;
+    scroll-margin-top: 76px;
+  }
+  .entries {
+    margin-left: 3px;
+  }
+  .milestone {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 16px;
+    padding-left: 16px;
+  }
+  .copy h3 {
+    margin-bottom: 8px;
+  }
+  .copy .note {
+    margin-top: 10px;
+    padding-top: 6px;
+  }
+  .photos {
+    gap: 5px;
+  }
+  .photos .fullPhoto {
+    max-height: 360px;
+  }
+}

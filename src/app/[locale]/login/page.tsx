@@ -4,12 +4,19 @@ import { LoginForm } from '@/components/login-form';
 import { SiteRegistrationFooter } from '@/components/site-registration-footer';
 import loginStyles from '@/components/loginForm.module.css';
 
-export default async function LoginPage({ params }: { params: Promise<{ locale: string }> }) {
-  const { locale } = await params;
-  if (await auth()) redirect(`/${locale}/admin/products`);
+export default async function LoginPage({
+  params,
+  searchParams,
+}: {
+  params: Promise<{ locale: string }>;
+  searchParams: Promise<{ next?: string | string[] }>;
+}) {
+  const [{ locale }, { next }] = await Promise.all([params, searchParams]);
+  const weddingAdmin = next === 'wedding-admin';
+  if (await auth()) redirect(weddingAdmin ? '/wedding/admin' : `/${locale}/admin/products`);
   return (
     <div className={loginStyles.layout}>
-      <LoginForm />
+      <LoginForm weddingAdmin={weddingAdmin} />
       <SiteRegistrationFooter />
     </div>
   );

@@ -1,0 +1,334 @@
+.cover {
+  --cover-red: #8b292f;
+  --cover-ink: #4a3029;
+  --cover-muted: #80695e;
+  --cover-rule: #cfb8a6;
+  --cover-paper: #faf1e3;
+  position: relative;
+  flex: 1;
+  color: var(--cover-ink);
+  background: transparent;
+}
+.header {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: min(100% - 64px, 1040px);
+  margin: 0 auto;
+  padding-block: 28px 20px;
+}
+.header > span {
+  color: var(--cover-muted);
+  font-family: var(--serif);
+  font-size: 17px;
+  letter-spacing: 0.16em;
+}
+.stage {
+  perspective: 1800px;
+  perspective-origin: 50% 42%;
+  display: grid;
+  justify-items: center;
+  gap: 18px;
+  padding: clamp(24px, 5vh, 56px) max(32px, 5vw) 48px;
+}
+.booklet {
+  position: relative;
+  display: grid;
+  grid-template-columns: 1.15fr 1fr;
+  width: min(100%, 1040px);
+  transform-origin: left center;
+  background: var(--cover-paper);
+  box-shadow:
+    0 12px 32px #5030250d,
+    0 1px 3px #50302512;
+}
+.photoPanel {
+  z-index: 1;
+  display: grid;
+  align-content: center;
+  min-width: 0;
+  padding: 20px;
+  background: var(--cover-paper);
+}
+.photoPanel img {
+  aspect-ratio: 3 / 2;
+  height: auto;
+}
+.paper {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  min-width: 0;
+  min-height: 440px;
+  padding: 42px clamp(20px, 3vw, 44px);
+  background: var(--cover-paper);
+  text-align: center;
+}
+.paper .eyebrow {
+  color: var(--cover-red);
+  font-family: var(--serif);
+  font-size: 15px;
+  letter-spacing: 0.28em;
+}
+.paper .coupleNames {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: clamp(10px, 1.5vw, 18px);
+  margin-top: 18px;
+  color: var(--cover-ink);
+  font-size: clamp(25px, 2.8vw, 34px);
+  line-height: 1.5;
+  letter-spacing: 0.04em;
+  white-space: nowrap;
+}
+.nameDivider {
+  color: var(--cover-red);
+  font-size: 18px;
+}
+.paper .message {
+  margin-top: 12px;
+  color: var(--cover-muted);
+  font-family: var(--serif);
+  font-size: 16px;
+  letter-spacing: 0.06em;
+}
+.paper ul {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  width: 100%;
+  max-width: 340px;
+  margin: 30px 0 0;
+  padding: 0;
+  list-style: none;
+}
+.paper li {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding-inline: 8px;
+}
+.paper li + li {
+  border-left: 1px solid var(--cover-rule);
+}
+.paper li > span {
+  font-family: var(--serif);
+  font-size: 17px;
+  letter-spacing: 0.04em;
+}
+.paper time {
+  color: var(--cover-muted);
+  font-size: 12px;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+.paper .openButton {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  gap: 24px;
+  min-width: 176px;
+  min-height: 48px;
+  margin-top: 32px;
+  padding: 10px 24px;
+  border: 1px solid var(--cover-red);
+  border-radius: 2px;
+  background: var(--cover-red);
+  color: var(--cover-paper);
+  font-family: var(--serif);
+  font-size: 16px;
+  letter-spacing: 0.12em;
+  transition:
+    background 160ms ease,
+    transform 160ms ease;
+}
+.openButton:hover:not(:disabled) {
+  background: color-mix(in srgb, var(--cover-red) 85%, var(--cover-ink));
+}
+.openButton:active:not(:disabled) {
+  transform: translateY(1px);
+}
+.secondaryNav {
+  display: flex;
+  justify-content: center;
+  gap: 28px;
+}
+.secondaryNav button {
+  min-height: 44px;
+  padding: 4px 8px;
+  border: 0;
+  background: none;
+  color: var(--cover-muted);
+  font-size: 13px;
+  transition: color 160ms ease;
+}
+.secondaryNav button:hover:not(:disabled),
+.secondaryNav button:active:not(:disabled) {
+  color: var(--cover-red);
+  text-decoration: underline;
+  text-underline-offset: 5px;
+}
+.cover.opening button:disabled {
+  opacity: 1;
+}
+.cover.opening {
+  overflow: clip;
+}
+.opening .booklet::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  pointer-events: none;
+  background: linear-gradient(100deg, #4a302966, #fff8eb99 48%, #4a302933);
+  animation: foldLight var(--cover-exit-duration) ease-in-out both;
+}
+.opening .booklet {
+  animation: invitationExit var(--cover-exit-duration) cubic-bezier(0.65, 0, 0.3, 1) both;
+}
+.opening .header,
+.opening .secondaryNav {
+  animation: detailExit 220ms ease-in both;
+}
+.opening .openButton {
+  animation: invitationPress 180ms ease-out both;
+}
+.opening .openButton span {
+  animation: invitationArrow 240ms ease-out both;
+}
+@keyframes invitationExit {
+  0% {
+    opacity: 1;
+    transform: translateZ(0) rotateY(0);
+  }
+  18% {
+    opacity: 1;
+    transform: translateZ(70px) rotateY(5deg);
+    box-shadow: 20px 32px 70px #50302533;
+  }
+  78% {
+    opacity: 1;
+    transform: translateZ(20px) rotateY(-72deg);
+  }
+  to {
+    opacity: 0;
+    transform: translateZ(0) rotateY(-100deg);
+    box-shadow: 6px 16px 36px #50302508;
+  }
+}
+@keyframes foldLight {
+  0%,
+  12% {
+    opacity: 0;
+  }
+  55% {
+    opacity: 0.7;
+  }
+  to {
+    opacity: 0.2;
+  }
+}
+@keyframes detailExit {
+  to {
+    opacity: 0;
+    transform: translateY(-6px);
+  }
+}
+@keyframes invitationPress {
+  50% {
+    transform: translateY(2px) scale(0.98);
+  }
+  to {
+    transform: translateY(0) scale(1);
+  }
+}
+@keyframes invitationArrow {
+  to {
+    opacity: 0;
+    transform: translateX(22px);
+  }
+}
+@media (max-width: 720px) {
+  .header {
+    width: calc(100% - 40px);
+    padding-block: 24px 16px;
+  }
+  .header > span {
+    font-size: 15px;
+  }
+  .stage {
+    gap: 12px;
+    padding: 16px 20px 28px;
+  }
+  .booklet {
+    max-width: 440px;
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .photoPanel {
+    padding: 0;
+  }
+  .paper {
+    min-height: auto;
+    padding: 30px 20px 32px;
+  }
+  .paper .coupleNames {
+    gap: 14px;
+    margin-top: 14px;
+    font-size: clamp(25px, 6.8vw, 32px);
+  }
+  .paper .message {
+    margin-top: 10px;
+    font-size: 15px;
+  }
+  .paper ul {
+    margin-top: 26px;
+  }
+  .paper li {
+    padding-inline: 4px;
+  }
+  .paper .openButton {
+    margin-top: 28px;
+  }
+}
+@media (min-width: 721px) and (max-width: 900px) {
+  .booklet {
+    grid-template-columns: 1fr 1fr;
+  }
+  .photoPanel {
+    padding: 14px;
+  }
+  .paper {
+    min-height: 400px;
+    padding-inline: 16px;
+  }
+  .paper .coupleNames {
+    gap: 10px;
+    font-size: 25px;
+  }
+}
+@media (max-width: 720px) and (max-height: 760px) {
+  .header {
+    padding-block: 8px 6px;
+  }
+  .stage {
+    gap: 4px;
+    padding-block: 4px 6px;
+  }
+  .paper {
+    padding: 16px 20px 18px;
+  }
+  .paper .coupleNames {
+    margin-top: 8px;
+  }
+  .paper .message {
+    margin-top: 6px;
+  }
+  .paper ul {
+    margin-top: 16px;
+  }
+  .paper .openButton {
+    margin-top: 18px;
+  }
+}

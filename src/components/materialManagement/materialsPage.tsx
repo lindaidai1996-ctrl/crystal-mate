@@ -276,15 +276,22 @@ function BatchPrices({ item, card = false }: { item: Material; card?: boolean })
     const weightSummary = weights.map((weight) => weight.text).join(' · ');
     return (
       <div className={materialStyles.batchHeading} key={value.id}>
-        {href ? (
-          <Link href={href} className={materialStyles.batchName} title={name}>
-            {name}
-          </Link>
-        ) : (
-          <span className={materialStyles.batchName} title={name}>
-            {name}
-          </span>
-        )}
+        <div className={materialStyles.batchIdentity}>
+          {href ? (
+            <Link href={href} className={materialStyles.batchName} title={name}>
+              {name}
+            </Link>
+          ) : (
+            <span className={materialStyles.batchName} title={name}>
+              {name}
+            </span>
+          )}
+          {entry && (
+            <span className={materialStyles.batchDistributor}>
+              {editor('distributor')} {entry.distributor.name}
+            </span>
+          )}
+        </div>
         {weightSummary && (
           <span
             className={materialStyles.weightSummary}

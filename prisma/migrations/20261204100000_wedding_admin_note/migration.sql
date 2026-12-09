@@ -1,0 +1,1 @@
+ALTER TABLE "WeddingRsvp" ADD COLUMN "adminNote" TEXT NOT NULL DEFAULT '';

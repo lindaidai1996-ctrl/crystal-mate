@@ -1,0 +1,1817 @@
+{
+  "mountains": {
+    "alt": "我们捧着花并肩站在雪山前",
+    "variants": [
+      {
+        "src": "/wedding/mountains-360-952cdb6cedcf.webp",
+        "width": 360,
+        "height": 480
+      },
+      {
+        "src": "/wedding/mountains-640-b533156d3356.webp",
+        "width": 640,
+        "height": 854
+      },
+      {
+        "src": "/wedding/mountains-960-869309e1c45d.webp",
+        "width": 960,
+        "height": 1281
+      },
+      {
+        "src": "/wedding/mountains-1600-b4ec2f54278e.webp",
+        "width": 1600,
+        "height": 2135
+      }
+    ],
+    "placeholder": "data:image/webp;base64,UklGRsIAAABXRUJQVlA4ILYAAACQBQCdASoYACAAPxF4sFIsJySisBgIAYAiCUAKpIeAi/0o61kQBZJ6EQK9zwpN5bMOpw20AAD++6Ke9Ukw/hfqMU6mvsfkys4unBy9aWH84o31QRMPLiH3pmTR17LTq5c/CqbrTMkVtCn9WKYu1JAh8aRCZyDB3FsChYmp5J3C14323YVFPBcvUybJYpa9XhaN/cRydopDYpVg/v4IgZVXeYoOiB4J7Z4fygxEx0PNVb9hZZAoAA=="
+  },
+  "mountain-embrace": {
+    "alt": "我们在雪山前相拥，手里捧着黄花",
+    "variants": [
+      {
+        "src": "/wedding/mountain-embrace-360-b0a57b4bafda.webp",
+        "width": 360,
+        "height": 270
+      },
+      {
+        "src": "/wedding/mountain-embrace-640-824b83660890.webp",
+        "width": 640,
+        "height": 480
+      },
+      {
+        "src": "/wedding/mountain-embrace-960-552af647d637.webp",
+        "width": 960,
+        "height": 721
+      },
+      {
+        "src": "/wedding/mountain-embrace-1600-1195d5bf2651.webp",
+        "width": 1600,
+        "height": 1201
+      }
+    ],
+    "placeholder": "data:image/webp;base64,UklGRrgAAABXRUJQVlA4IKwAAAAwBQCdASoYABIAPxGAuFWsKCUjKAgBgCIJYgDO7BEdmSltD/WikxdmIEpsqVPqEZcyYAD+30IbkM2v4KpoHu3bXUJTn16anNLTB72dD5J9euQvEuHUwWmedXXgNkDPqJZLOJCgdA3caifPJoCgNO2l0opi5mOwrtGGnWvLqj8XbvlbsyBTibRLF7l2VfhxhRKRKYJAnMCczWziZK0kOoK4aG2H4fypkffWcAAA"
+  },
+  "meadow-bouquet": {
+    "alt": "穿婚纱的她坐在草地上举起捧花",
+    "variants": [
+      {
+        "src": "/wedding/meadow-bouquet-360-0c90a5d764a0.webp",
+        "width": 360,
+        "height": 270
+      },
+      {
+        "src": "/wedding/meadow-bouquet-640-cd1537bb4058.webp",
+        "width": 640,
+        "height": 480
+      },
+      {
+        "src": "/wedding/meadow-bouquet-960-2981b4bb3188.webp",
+        "width": 960,
+        "height": 721
+      },
+      {
+        "src": "/wedding/meadow-bouquet-1600-efeb97c4a42a.webp",
+        "width": 1600,
+        "height": 1201
+      }
+    ],
+    "placeholder": "data:image/webp;base64,UklGRpgAAABXRUJQVlA4IIwAAADQBACdASoYABIAPxGAt1WsJ6UjKAgBgCIJQA7gAEXNMONiAfSw4bWmqI9Js7JJgAD+6rP7sBnkrT4I6ATjPg655JhHrsiHRDmpBVqinKB5+19gTf/WcwFYLbeY38obe1Lt/gEomth8h4h3rjX6Eo27RHw2C9YCJy3vKZFi4FzBcOjXsLk2TaEROzYAAA=="
+  },
+  "meadow-flowers": {
+    "alt": "在雪山脚下的草地上，他单膝跪地递来一束花",
+    "variants": [
+      {
+        "src": "/wedding/meadow-flowers-360-192768f6f1ac.webp",
+        "width": 360,
+        "height": 270
+      },
+      {
+        "src": "/wedding/meadow-flowers-640-0c9ffbbbe073.webp",
+        "width": 640,
+        "height": 480
+      },
+      {
+        "src": "/wedding/meadow-flowers-960-48e4580287bd.webp",
+        "width": 960,
+        "height": 721
+      },
+      {
+        "src": "/wedding/meadow-flowers-1600-653b75198124.webp",
+        "width": 1600,
+        "height": 1201
+      }
+    ],
+    "placeholder": "data:image/webp;base64,UklGRpIAAABXRUJQVlA4IIYAAACQBACdASoYABIAPxF4tlOsJyUiqAqpgCIJYgAALnPr11KhpTF0cAKg2nqdpwAA/u1OQa2NbtjeEvtvTq9nsethP36YTooYcy5+k4fejb/qbrfkS9K9SCNdhM1GLaQyFRuxrz6Cszwpi2AGpPu6PA6r+Ao0zP4GWoMKqxKMnH2AqX1i3CaAAA=="
+  },
+  "meadow-together": {
+    "alt": "我们坐在草地上，相视而笑",
+    "variants": [
+      {
+        "src": "/wedding/meadow-together-360-3e6d7f44d314.webp",
+        "width": 360,
+        "height": 480
+      },
+      {
+        "src": "/wedding/meadow-together-640-54b5def3852f.webp",
+        "width": 640,
+        "height": 852
+      },
+      {
+        "src": "/wedding/meadow-together-960-1fcf0f95cd1f.webp",
+        "width": 960,
+        "height": 1279
+      },
+      {
+        "src": "/wedding/meadow-together-1600-efba0c9c2322.webp",
+        "width": 1600,
+        "height": 2131
+      }
+    ],
+    "placeholder": "data:image/webp;base64,UklGRuoAAABXRUJQVlA4IN4AAADQBQCdASoYACAAPxF2sVKsJyQisBgIAYAiCWYAxvmywosiZLjt6adS0t/qz3W5kll6N4BiD/M8AM3sTriQRoQYIwzFjdmn+NTASbOsntYdxdlL29CViKvyn8+QTHxv16ApIQMieoPx5rgbIvi6cEjzpJvYsbuKCbrqsmLdjFZ5Ccjg1rUL1OZS3qbOp5NQClw+28i9z6IJ7wsX6EknwFCS04IdU0/CpxPhbr7YS2vwa6dTZLm7musF/JSaotqtjPEkanHwATLN4AVTDXSBhozFKSrZECK4KIYQRI6gAAA="
+  },
+  "mountain-smile": {
+    "alt": "我们拿着捧花，在草地上转头看向彼此",
+    "variants": [
+      {
+        "src": "/wedding/mountain-smile-360-b7ce52f62eac.webp",
+        "width": 360,
+        "height": 271
+      },
+      {
+        "src": "/wedding/mountain-smile-640-7baffb6ef9f2.webp",
+        "width": 640,
+        "height": 483
+      },
+      {
+        "src": "/wedding/mountain-smile-960-a9e15a38dfc8.webp",
+        "width": 960,
+        "height": 724
+      },
+      {
+        "src": "/wedding/mountain-smile-1600-e8dd8ebd3692.webp",
+        "width": 1600,
+        "height": 1207
+      }
+    ],
+    "placeholder": "data:image/webp;base64,UklGRqoAAABXRUJQVlA4IJ4AAAAQBQCdASoYABIAPxF8tVOsJ6SiqAqpgCIJYgAAMVPx78yM0LCnh1DpsBrUvzBjmTCAAP4GEafCWbHwGVHPSQ7WW5jilOGm5FK8KxOWB/9ifJaOl3JmRaz8fvCZKGcLcXqCA6FMAmvMhI6I4vejaADlc5z/YDTnplVHCOHe+SFh0FukfFWJr0Ci/LaKEjzTwVLZHiq2aCSB7kabUYAAAA=="
+  },
+  "lake": {
+    "alt": "湖边，他单膝跪地牵起她的手",
+    "variants": [
+      {
+        "src": "/wedding/lake-360-ecbf5ac861f7.webp",
+        "width": 360,
+        "height": 481
+      },
+      {
+        "src": "/wedding/lake-640-0104108f5619.webp",
+        "width": 640,
+        "height": 855
+      },
+      {
+        "src": "/wedding/lake-960-d63f3cb231cc.webp",
+        "width": 960,
+        "height": 1283
+      },
+      {
+        "src": "/wedding/lake-1279-fb26a2158364.webp",
+        "width": 1279,
+        "height": 1709
+      }
+    ],
+    "placeholder": "data:image/webp;base64,UklGRqQAAABXRUJQVlA4IJgAAACQBACdASoYACAAPxF8slQsJ6QjKAqpgCIJQAAj2ivljiUa+0R+ObH3oNIGQaAA/ruqBKtXiVcXWTNQlN/8XdiIpeIn/r1pbn9V7Smswwt0w/s8Wp2KQoCxLLlEwtThHd8koFvk9BOtLHAn695gXrfG4bBcNS/xQVIojAATkWK4ZD2JgHJsgWmwoTkGzn+9fLX6PeSxzfnIAA=="
+  },
+  "lake-bouquet": {
+    "alt": "我们背对镜头面向湖水，他把一束花藏在身后",
+    "variants": [
+      {
+        "src": "/wedding/lake-bouquet-360-e04a1a61ba43.webp",
+        "width": 360,
+        "height": 399
+      },
+      {
+        "src": "/wedding/lake-bouquet-640-972d31529a89.webp",
+        "width": 640,
+        "height": 710
+      },
+      {
+        "src": "/wedding/lake-bouquet-960-63347531785b.webp",
+        "width": 960,
+        "height": 1065
+      },
+      {
+        "src": "/wedding/lake-bouquet-1279-7760fdaada65.webp",
+        "width": 1279,
+        "height": 1419
+      }
+    ],
+    "placeholder": "data:image/webp;base64,UklGRsAAAABXRUJQVlA4ILQAAAAQBQCdASoYABsAPxF0rVCsJqQisBgMAYAiCWIAnQAunUvVxyvsfeyn+Y4g1RWf/CmAAO0B920ceLnX04JdKTWzZBPGpZuO/scf+ElsYLWwnCTDW1ZuxCu/DnBsjsYpOt5ei1if5LOZBLIXwx2S2JQOfp+SG/zKg/DNin0GhwCWLkDs2BD/UDs+dv6xn45unpoY+Fmb5cMmToKD8m+X3AQGVk3EdAo7Pv0BKpjpXBIuAA7dwAA="
+  },
+  "lake-bubbles": {
+    "alt": "她坐在湖边的花地里，面前飘着泡泡",
+    "variants": [
+      {
+        "src": "/wedding/lake-bubbles-360-3409fc321b07.webp",
+        "width": 360,
+        "height": 270
+      },
+      {
+        "src": "/wedding/lake-bubbles-640-b95049872940.webp",
+        "width": 640,
+        "height": 480
+      },
+      {
+        "src": "/wedding/lake-bubbles-960-bdf319ddbe97.webp",
+        "width": 960,
+        "height": 721
+      },
+      {
+        "src": "/wedding/lake-bubbles-1600-fae1150657f0.webp",
+        "width": 1600,
+        "height": 1201
+      }
+    ],
+    "placeholder": "data:image/webp;base64,UklGRooAAABXRUJQVlA4IH4AAACQBACdASoYABIAPxF+t1WsJ6UjKAgBgCIJZAC7ABEcLIJ1h43eR6C2yLY6u4AA+lSOTmMcZa3g3BncIsW+zT7n35obDSaaOG7Nk20PbUlu0SWDbFhEcWOPsV2QdkPVorDQahz2Wd4jbsCilu7PO1NSWC1HLbiEa3z7wXu/AAA="
+  },
+  "lake-meadow": {
+    "alt": "白色裙摆铺在湖边开满黄花的草地上",
+    "variants": [
+      {
+        "src": "/wedding/lake-meadow-360-c94b0ab9090f.webp",
+        "width": 360,
+        "height": 270
+      },
+      {
+        "src": "/wedding/lake-meadow-640-1be62e7614ab.webp",
+        "width": 640,
+        "height": 480
+      },
+      {
+        "src": "/wedding/lake-meadow-960-1d65c23111eb.webp",
+        "width": 960,
+        "height": 721
+      },
+      {
+        "src": "/wedding/lake-meadow-1600-da2f5bbfafcf.webp",
+        "width": 1600,
+        "height": 1201
+      }
+    ],
+    "placeholder": "data:image/webp;base64,UklGRqAAAABXRUJQVlA4IJQAAAAQBQCdASoYABIAPxF8t1OsJ6WiqAqpgCIJYgDHFMgBhDuUiUGmhvFRGxLMI5oYt5+EAN0n+snVb2KH/sb55W4rY5fN0enOQfBI/OtIQxW8HJZSmSQpbMgbqPOblqOHhNCDls3QZmJHE75GAG6K+/5epBSCMbNsjwASRKFc8dskWtrSA/5m5UoXt7Pxn5suW3x7sAAA"
+  },
+  "lake-double-happiness": {
+    "alt": "我们在湖边一起举起一枚红色双喜字",
+    "variants": [
+      {
+        "src": "/wedding/lake-double-happiness-360-60e8747c716f.webp",
+        "width": 360,
+        "height": 480
+      },
+      {
+        "src": "/wedding/lake-double-happiness-640-1c86bc552561.webp",
+        "width": 640,
+        "height": 853
+      },
+      {
+        "src": "/wedding/lake-double-happiness-960-56fd38c39a05.webp",
+        "width": 960,
+        "height": 1279
+      },
+      {
+        "src": "/wedding/lake-double-happiness-1279-f8d6deb064e1.webp",
+        "width": 1279,
+        "height": 1704
+      }
+    ],
+    "placeholder": "data:image/webp;base64,UklGRpIAAABXRUJQVlA4IIYAAACwBACdASoYACAAPxFytFCsJqUiqA1RgCIJYgCxDJPGLopm6bdpxOFlyK7GFfeAAPeZFDowyGQ49mES7DZV2rLsMIsxvEuldu2E/1g0ELZWPWnZQrNS7u4+muq5Q6eJjRWnVD0jJBolsMo1s1/qKR1Q2p34jJ88LqFuirBeyuQMqlV8PaUQAA=="
+  },
+  "lake-veil": {
+    "alt": "戴着头纱的她望向蓝色湖面",
+    "variants": [
+      {
+        "src": "/wedding/lake-veil-360-562c9bd67a0b.webp",
+        "width": 360,
+        "height": 270
+      },
+      {
+        "src": "/wedding/lake-veil-640-705612d3d9b1.webp",
+        "width": 640,
+        "height": 480
+      },
+      {
+        "src": "/wedding/lake-veil-960-c238ea005e9f.webp",
+        "width": 960,
+        "height": 720
+      },
+      {
+        "src": "/wedding/lake-veil-1600-16128c21cb12.webp",
+        "width": 1600,
+        "height": 1200
+      }
+    ],
+    "placeholder": "data:image/webp;base64,UklGRowAAABXRUJQVlA4IIAAAADQBACdASoYABIAPxFytFCsJqUiqA1RgCIJZACxDQCJ/gHnm80/L3YVQEbuM8B2gAD6WBFHCKZFXr8n7LMbC9JUxCm9G5dchb3Z2PMQPXFxfF7cSF5CGH9OqRvo3NsA32TT4OP/T/wISlFmn0HvCrddVAGdmbDMnnaXFEsox+4AAA=="
+  },
+  "married": {
+    "alt": "红幕前，她托着脸靠在他身边",
+    "variants": [
+      {
+        "src": "/wedding/married-360-4ae9cad46e71.webp",
+        "width": 360,
+        "height": 240
+      },
+      {
+        "src": "/wedding/married-640-9eeaebef65cc.webp",
+        "width": 640,
+        "height": 427
+      },
+      {
+        "src": "/wedding/married-960-2eac31648e49.webp",
+        "width": 960,
+        "height": 640
+      },
+      {
+        "src": "/wedding/married-1600-5482d694e690.webp",
+        "width": 1600,
+        "height": 1067
+      }
+    ],
+    "placeholder": "data:image/webp;base64,UklGRowAAABXRUJQVlA4IIAAAABQBACdASoYABAAPxFysFAsJqSisAgBgCIJbACdMoADTrO5dv3lzPhirQRAAP7i3lo5bjr4vWrJvYrdEzbGI/lzAm4RIuD8Mv+ElRDU5HhZN+Wco9e6JDSzVt1++LfjYRofQAfc+jBeFpt0Hc01uQQh1y9l74V4s9RXTVddMkAAAA=="
+  },
+  "registration-portrait": {
+    "alt": "我们端端正正地并肩坐在红幕前",
+    "variants": [
+      {
+        "src": "/wedding/registration-portrait-360-5c0ef62f9297.webp",
+        "width": 360,
+        "height": 240
+      },
+      {
+        "src": "/wedding/registration-portrait-640-de2419afb062.webp",
+        "width": 640,
+        "height": 427
+      },
+      {
+        "src": "/wedding/registration-portrait-960-468f1e4f3c9e.webp",
+        "width": 960,
+        "height": 640
+      },
+      {
+        "src": "/wedding/registration-portrait-1600-2bffbe119544.webp",
+        "width": 1600,
+        "height": 1067
+      }
+    ],
+    "placeholder": "data:image/webp;base64,UklGRooAAABXRUJQVlA4IH4AAACwBACdASoYABAAPxFysFAsJqSisAgBgCIJbACdMoR2WCnIH8m8XweNv1fydZAAAP7i3KKYkOZuH5Q89fIOSPUMGI8XsvLjEjxxUCiKBDi+puSJT5suJgwvD0lePiuQ8Nf4vgMr7vjMOH7qPug91UbcneXPfSikc9bZRmzs4AA="
+  },
+  "registration-booklets": {
+    "alt": "我们靠在一起，各自举起一本红色结婚证",
+    "variants": [
+      {
+        "src": "/wedding/registration-booklets-360-2ac9c6f4611c.webp",
+        "width": 360,
+        "height": 240
+      },
+      {
+        "src": "/wedding/registration-booklets-640-a5c0027ce06a.webp",
+        "width": 640,
+        "height": 427
+      },
+      {
+        "src": "/wedding/registration-booklets-960-e7d67fc6ce3d.webp",
+        "width": 960,
+        "height": 640
+      },
+      {
+        "src": "/wedding/registration-booklets-1600-5319aeddaed9.webp",
+        "width": 1600,
+        "height": 1067
+      }
+    ],
+    "placeholder": "data:image/webp;base64,UklGRpQAAABXRUJQVlA4IIgAAACQBACdASoYABAAPxFysFAsJqSisAgBgCIJbACsOUE4AITMX+uO9hebW7Z5vkAA/uK3BMVEp2KbxxGUs/v34zJ0WwuTMGtdzDCBpQ0C7ZuYmRha/6eQrhBRFkHHf4lhaoJ4NnsCr9OospPx0Q7W4I40whXToBfUkAdXNLmEB1yL8OmPJ14CyAAA"
+  },
+  "registration-note": {
+    "alt": "我们举着写有“我们结婚啦”的红纸",
+    "variants": [
+      {
+        "src": "/wedding/registration-note-360-dd5f8dd082e6.webp",
+        "width": 360,
+        "height": 240
+      },
+      {
+        "src": "/wedding/registration-note-640-b5065403b702.webp",
+        "width": 640,
+        "height": 427
+      },
+      {
+        "src": "/wedding/registration-note-960-2448b54d95ef.webp",
+        "width": 960,
+        "height": 640
+      },
+      {
+        "src": "/wedding/registration-note-1600-6f59be47e9b5.webp",
+        "width": 1600,
+        "height": 1067
+      }
+    ],
+    "placeholder": "data:image/webp;base64,UklGRpgAAABXRUJQVlA4IIwAAABwBACdASoYABAAPxFwsFAsJiSisAgBgCIJbACdMoADTq7tnzXBOHUvv8xwAAD+4u4LwXRooYZMDmC6HkV3E33l487HuKMCyrAOE+WG4/aP5H9FhVlecyj0RepMFw029WmwwS9+1R4tgERv/kex6PXpSQByUK7gyAa8dqCuUuuCCONxusrqQq/FUrAAAA=="
+  },
+  "registration-playful": {
+    "alt": "红幕前，她指着他的脸，两人看向镜头",
+    "variants": [
+      {
+        "src": "/wedding/registration-playful-360-181edaa8136b.webp",
+        "width": 360,
+        "height": 240
+      },
+      {
+        "src": "/wedding/registration-playful-640-94c461e6c0a6.webp",
+        "width": 640,
+        "height": 427
+      },
+      {
+        "src": "/wedding/registration-playful-960-ffba6a96e0d5.webp",
+        "width": 960,
+        "height": 640
+      },
+      {
+        "src": "/wedding/registration-playful-1600-7028098763cd.webp",
+        "width": 1600,
+        "height": 1067
+      }
+    ],
+    "placeholder": "data:image/webp;base64,UklGRpYAAABXRUJQVlA4IIoAAACQBACdASoYABAAPxFysFAsJqSisAgBgCIJbACsLwAVf+320Q9sLGFf53GsrUAA/uK54ssppdNlnM44O4PeBgCaG4QgW2m3cpxZdXFZRYLYoim+PMWWvzdWc5/i3QFtp/aM8jL+AgXadjrHQpnfuNMMHGUx5lgyWbp6zOOYEFJeYnXWf3kbsVgAAAA="
+  },
+  "registration-banners": {
+    "alt": "我们靠在一起，举着写有“娶了”和“嫁了”的红纸",
+    "variants": [
+      {
+        "src": "/wedding/registration-banners-360-626e4c546937.webp",
+        "width": 360,
+        "height": 240
+      },
+      {
+        "src": "/wedding/registration-banners-640-a2996e023269.webp",
+        "width": 640,
+        "height": 427
+      },
+      {
+        "src": "/wedding/registration-banners-960-a9e173e56b64.webp",
+        "width": 960,
+        "height": 640
+      },
+      {
+        "src": "/wedding/registration-banners-1600-cafc8b34e30b.webp",
+        "width": 1600,
+        "height": 1067
+      }
+    ],
+    "placeholder": "data:image/webp;base64,UklGRpQAAABXRUJQVlA4IIgAAABQBACdASoYABAAPxFysFAsJqSisAgBgCIJbACdMoR3ACnHuHIi7+px9JwAAP7it3WseZZ6P1rBJJ3dawGD+7LkqVnPk3i7zLiOoxqMYeeJ9MQG8nMgYr+VAwl6e71GV55peBxitl6Oo7bSca7iWx3fWi8STSsgweT8tpq804SDKJ69609Rw0gA"
+  },
+  "confession-friends": {
+    "alt": "表白那天，几位朋友在 KTV 里合影",
+    "variants": [
+      {
+        "src": "/wedding/confession-friends-360-de61bdaefc45.webp",
+        "width": 360,
+        "height": 203
+      },
+      {
+        "src": "/wedding/confession-friends-640-8ffa4dca8423.webp",
+        "width": 640,
+        "height": 360
+      },
+      {
+        "src": "/wedding/confession-friends-960-a58decd85cde.webp",
+        "width": 960,
+        "height": 540
+      },
+      {
+        "src": "/wedding/confession-friends-1600-c6241e538dad.webp",
+        "width": 1600,
+        "height": 900
+      }
+    ],
+    "placeholder": "data:image/webp;base64,UklGRnIAAABXRUJQVlA4IGYAAABQBACdASoYAA4APxFysFAsJqSisAgBgCIJYwCsACHpc5+PU0CUd4tLOG7AAP7kWUL1HaFn6q8iuN/0NDQ5puIUpAQnsmR5uNytJfam2TuJivcofW2DFOOURhHeQrcOomez0RI0AAA="
+  },
+  "zhuhai-aquarium": {
+    "alt": "我们在蓝色灯光下合影",
+    "variants": [
+      {
+        "src": "/wedding/zhuhai-aquarium-360-fe711dae6d31.webp",
+        "width": 360,
+        "height": 270
+      },
+      {
+        "src": "/wedding/zhuhai-aquarium-640-046bed1b8679.webp",
+        "width": 640,
+        "height": 480
+      },
+      {
+        "src": "/wedding/zhuhai-aquarium-960-41ad91941491.webp",
+        "width": 960,
+        "height": 720
+      },
+      {
+        "src": "/wedding/zhuhai-aquarium-1440-028247a4340e.webp",
+        "width": 1440,
+        "height": 1080
+      }
+    ],
+    "placeholder": "data:image/webp;base64,UklGRrgAAABXRUJQVlA4IKwAAAAwBQCdASoYABIAPxF8s1QsJ6QjKAqpgCIJagCdAAuq/G6QqsaXSw+aQgcPWOJ13kU4oAD+I078FCy+E+08biDsXjwKsW4aamvfmVOGPkGJXRQhd8N2ycgo6BwETdtlnFrDRaytEx1K8lmVwt1UCzi38Y3OdOWbujI/Ad5ZcPYptdao6Eb8ZQBzrQ+QTOKcht/1/0a6/YCs4RFFsPIMgLEEIxUD7ndeIT6aAAAA"
+  },
+  "zhuhai-seaside": {
+    "alt": "我们靠在珠海的海边栏杆旁",
+    "variants": [
+      {
+        "src": "/wedding/zhuhai-seaside-360-5114b7654f7e.webp",
+        "width": 360,
+        "height": 270
+      },
+      {
+        "src": "/wedding/zhuhai-seaside-640-3a29b50a9004.webp",
+        "width": 640,
+        "height": 480
+      },
+      {
+        "src": "/wedding/zhuhai-seaside-960-1055b67c74da.webp",
+        "width": 960,
+        "height": 720
+      },
+      {
+        "src": "/wedding/zhuhai-seaside-1440-b14da9d184b7.webp",
+        "width": 1440,
+        "height": 1080
+      }
+    ],
+    "placeholder": "data:image/webp;base64,UklGRooAAABXRUJQVlA4IH4AAAAwBQCdASoYABIAPxGAuFWsKCUjKAgBgCIJQBadAdfVyXz/OqPJZKeprgay2mtM5ibiUACnwhGIBKihghXZAdCr/qpf39QFGoBT1iTYmgMqP5PQesTDda0egsLolh0TZGsS/AcLSl4EVf7qX817XJ47C8e+6N5Om9cyEdAAAAA="
+  },
+  "zhuhai-bike": {
+    "alt": "珠海，一辆自行车沿着绿树间的小路骑远",
+    "variants": [
+      {
+        "src": "/wedding/zhuhai-bike-360-7f2b9c99cd91.webp",
+        "width": 360,
+        "height": 203
+      },
+      {
+        "src": "/wedding/zhuhai-bike-640-32ff37c1cbeb.webp",
+        "width": 640,
+        "height": 360
+      },
+      {
+        "src": "/wedding/zhuhai-bike-960-ff430d036ec9.webp",
+        "width": 960,
+        "height": 540
+      },
+      {
+        "src": "/wedding/zhuhai-bike-1600-bd93cf75172b.webp",
+        "width": 1600,
+        "height": 900
+      }
+    ],
+    "placeholder": "data:image/webp;base64,UklGRnYAAABXRUJQVlA4IGoAAADQAwCdASoYAA4APxF2slEsJySisAgBgCIJQBkTVf4bLLnmst2JifAA/nk5ry47YtgrRQ6QDzQ2p/As9huOZwOdzxv5DFyfOuJY23oymMOiHHKFtVQY8qRfmH5RPr7D7ZAn1kU8Y0qkaAAA"
+  },
+  "macau-ruins": {
+    "alt": "澳门夜色里，我们在大三巴牌坊前合影",
+    "variants": [
+      {
+        "src": "/wedding/macau-ruins-360-4812744f466c.webp",
+        "width": 360,
+        "height": 270
+      },
+      {
+        "src": "/wedding/macau-ruins-640-f2fe9db51fea.webp",
+        "width": 640,
+        "height": 480
+      },
+      {
+        "src": "/wedding/macau-ruins-960-2586d240b8cc.webp",
+        "width": 960,
+        "height": 720
+      },
+      {
+        "src": "/wedding/macau-ruins-1440-f1e9a0b6e982.webp",
+        "width": 1440,
+        "height": 1080
+      }
+    ],
+    "placeholder": "data:image/webp;base64,UklGRrQAAABXRUJQVlA4IKgAAABQBQCdASoYABIAPxGAt1WsJ6UjKAgBgCIJQBajZIH/AJZvclywrgsuQgoLYats2mSsuyAA/Uv1hJtCnhGqyb2If6ygQaFUocZnpY3FLuHyKP0HPfsYxSZ18Kcg4WxJ/fXsqm8CYckJbDITtxF2eLjzyylTE6xxKzmRI7ppfkdBWXb1RGkkZqiK/clDn3SqJGo6t9C4mUJ4Fnta8nZ7A8kV+BYAYn/jYAA="
+  },
+  "chaozhou-door": {
+    "alt": "我们坐在潮州一扇贴着红对联的门前",
+    "variants": [
+      {
+        "src": "/wedding/chaozhou-door-360-205bb31b048d.webp",
+        "width": 360,
+        "height": 273
+      },
+      {
+        "src": "/wedding/chaozhou-door-640-2d18c6828199.webp",
+        "width": 640,
+        "height": 485
+      },
+      {
+        "src": "/wedding/chaozhou-door-960-a9e9d7e8b7c7.webp",
+        "width": 960,
+        "height": 728
+      },
+      {
+        "src": "/wedding/chaozhou-door-1424-ef257ea680c3.webp",
+        "width": 1424,
+        "height": 1080
+      }
+    ],
+    "placeholder": "data:image/webp;base64,UklGRtoAAABXRUJQVlA4IM4AAABQBQCdASoYABIAPxF8slSsJ6QjKAqpgCIJagCxH2QlxgVA/Fg9j0o3x1PqcpyR5SnNxQAA/hZTkoHKfHfMutIOWwZDHUxQmAU29FVEUCR6tC34LLzzsNL5KiUfCwEuelNlSaxmOGYWLBQbRSXJ/MqzWpmv3tEH4Yxahz+DPpxJCL0yWgtc9n4dF0261pImrAxpJc+EY/PvQ2MVCx36lB/Q/NpKRZBqu9xLmj60H2YO2VlEMTW73XLlBgJGgWObpZh3Nd/XnvWFu9xmE9wAAA=="
+  },
+  "dog-at-home": {
+    "alt": "走廊里，大胃王在我们前面",
+    "variants": [
+      {
+        "src": "/wedding/dog-at-home-360-58ca038ebb78.webp",
+        "width": 360,
+        "height": 270
+      },
+      {
+        "src": "/wedding/dog-at-home-640-6b8dcf09ea7f.webp",
+        "width": 640,
+        "height": 480
+      },
+      {
+        "src": "/wedding/dog-at-home-960-98e347eca52e.webp",
+        "width": 960,
+        "height": 720
+      },
+      {
+        "src": "/wedding/dog-at-home-1440-617bbd0369ee.webp",
+        "width": 1440,
+        "height": 1080
+      }
+    ],
+    "placeholder": "data:image/webp;base64,UklGRpIAAABXRUJQVlA4IIYAAABwBACdASoYABIAPxF4slKsJySisBgIAYAiCWMAvzgxrJm/xpuTq+a0S89iAADZyxJ40TWg8z9ObjHYiFzVK9qCfnMAvcDNFwZnNRcMSx+4H2eD1x5nXMwAUP5Kf6wy24Kep8EP/NQAxg6eHrsClrfbcVh66Kv34CKLy59SI+tk8lYW5ugAAA=="
+  },
+  "dog-first-photos": {
+    "alt": "我们笑着和大胃王合影",
+    "variants": [
+      {
+        "src": "/wedding/dog-first-photos-360-0e4f0519cdd2.webp",
+        "width": 360,
+        "height": 270
+      },
+      {
+        "src": "/wedding/dog-first-photos-640-fd70ca0f4158.webp",
+        "width": 640,
+        "height": 480
+      },
+      {
+        "src": "/wedding/dog-first-photos-960-605282bac666.webp",
+        "width": 960,
+        "height": 720
+      },
+      {
+        "src": "/wedding/dog-first-photos-1600-b0446897d54b.webp",
+        "width": 1600,
+        "height": 1200
+      }
+    ],
+    "placeholder": "data:image/webp;base64,UklGRp4AAABXRUJQVlA4IJIAAACwBACdASoYABIAPxF4tVOsJyUoKAqpgCIJYwCxF3MAVIjiN7EBa71wngZcjDQAAPnqN/Uzz4vP2Ikf90+Tj/lQJjvsp2jEHa6tpHu4L1iR49FA83jkbV69tcZ+T2fqotcEPeryYRH7atRF6IEtIZYqUIpkEW/cnNohC2E6YdUVaig53f0KesBbWazm8ijVrCiAAA=="
+  },
+  "dog-smile": {
+    "alt": "大胃王张着嘴看向镜头",
+    "variants": [
+      {
+        "src": "/wedding/dog-smile-360-521c9050ab37.webp",
+        "width": 360,
+        "height": 162
+      },
+      {
+        "src": "/wedding/dog-smile-640-1f2d77001597.webp",
+        "width": 640,
+        "height": 288
+      },
+      {
+        "src": "/wedding/dog-smile-960-82c4d317f1ce.webp",
+        "width": 960,
+        "height": 432
+      },
+      {
+        "src": "/wedding/dog-smile-1600-e9789bf2c728.webp",
+        "width": 1600,
+        "height": 720
+      }
+    ],
+    "placeholder": "data:image/webp;base64,UklGRpIAAABXRUJQVlA4IIYAAADwAwCdASoYAAsAPxFysFCsJqSisAgBgCIJYgDG9BxCkyUrplb5LuwAAP00b8r9Y8BzAvpyLbLsIS6AzaS1U2O9vtYfxDxAbjkl4iOGsqU4/x7CxtG2l6imac9fvvDlNsowxrM1GuOZeeQrSIaRQJf+NVhfjNNrpD7HvTFLfT3nHCZqxQAAAA=="
+  },
+  "meet-parents-outside": {
+    "alt": "第一次见父母时留在户外的照片",
+    "variants": [
+      {
+        "src": "/wedding/meet-parents-outside-360-0a38fe18061c.webp",
+        "width": 360,
+        "height": 203
+      },
+      {
+        "src": "/wedding/meet-parents-outside-640-db7f0ce79def.webp",
+        "width": 640,
+        "height": 360
+      },
+      {
+        "src": "/wedding/meet-parents-outside-960-071e271d64a7.webp",
+        "width": 960,
+        "height": 540
+      },
+      {
+        "src": "/wedding/meet-parents-outside-1600-2a85638399a4.webp",
+        "width": 1600,
+        "height": 900
+      }
+    ],
+    "placeholder": "data:image/webp;base64,UklGRqQAAABXRUJQVlA4IJgAAAAQBACdASoYAA4APxFysFAsJqSisAgBgCIJYwCnFCLSdr8BcBYKDQpwGAD+h61BiPEPbzQYGjfdtugzazLMbZjFcET9DcalCUjKJ8mkRWU7yuYA9njxc9Ng5PiOySsqzIoAUdrvmoYS4rbUeTze3uxi4FZXU6Om/X0EaVzIRByaOZkp/c/o9jtMr7fJxwYo/6CRIcDwpKAAAA=="
+  },
+  "meet-parents-home": {
+    "alt": "穿着粉色外套的家人在桌边",
+    "variants": [
+      {
+        "src": "/wedding/meet-parents-home-360-8b2fdf16aa44.webp",
+        "width": 360,
+        "height": 162
+      },
+      {
+        "src": "/wedding/meet-parents-home-640-7407eb23a334.webp",
+        "width": 640,
+        "height": 288
+      },
+      {
+        "src": "/wedding/meet-parents-home-960-d122e0983f72.webp",
+        "width": 960,
+        "height": 432
+      },
+      {
+        "src": "/wedding/meet-parents-home-1280-4617614a9f29.webp",
+        "width": 1280,
+        "height": 576
+      }
+    ],
+    "placeholder": "data:image/webp;base64,UklGRnAAAABXRUJQVlA4IGQAAADQAwCdASoYAAsAPxF0sFCsJqSisAgBgCIJbAC06A4Ho/k6o6+1hkAA9x8NjWGls8O0fzle6rXqRJWIGrMpqrU1QD5/Yw+0w3uumhdNrLr7U2Bb/aQ5TKKboJ84ykxcT2v4hcAA"
+  },
+  "balloons-night": {
+    "alt": "我们在夜里提着成束的气球",
+    "variants": [
+      {
+        "src": "/wedding/balloons-night-360-af079676e926.webp",
+        "width": 360,
+        "height": 203
+      },
+      {
+        "src": "/wedding/balloons-night-640-75fc4309e9df.webp",
+        "width": 640,
+        "height": 360
+      },
+      {
+        "src": "/wedding/balloons-night-960-d237018214f5.webp",
+        "width": 960,
+        "height": 540
+      },
+      {
+        "src": "/wedding/balloons-night-1600-63f8cc56e5f5.webp",
+        "width": 1600,
+        "height": 900
+      }
+    ],
+    "placeholder": "data:image/webp;base64,UklGRooAAABXRUJQVlA4IH4AAAAwBACdASoYAA4APxFysFAsJqSisAgBgCIJQBOiP/wFcLJExKUZnZznYLAA/sv0MxsIZhRLqJ4R4tqc+exRj5pfYlkQO7BoYYznrysRz3YcWCGJ9eK0/FSQUvPeZhvIW3HIONa/EdK1Maj6zNXkCFQU0j5ymIevDZRFdSm/AAA="
+  },
+  "balloons-light": {
+    "alt": "街边的黄色气球亮着灯",
+    "variants": [
+      {
+        "src": "/wedding/balloons-light-360-329d46a7b31d.webp",
+        "width": 360,
+        "height": 270
+      },
+      {
+        "src": "/wedding/balloons-light-640-959aa8b9a284.webp",
+        "width": 640,
+        "height": 480
+      },
+      {
+        "src": "/wedding/balloons-light-960-0fab9a3c099f.webp",
+        "width": 960,
+        "height": 720
+      },
+      {
+        "src": "/wedding/balloons-light-1440-580dfb51fd34.webp",
+        "width": 1440,
+        "height": 1080
+      }
+    ],
+    "placeholder": "data:image/webp;base64,UklGRpwAAABXRUJQVlA4IJAAAADwBACdASoYABIAPxF6tFQsJ6SjKAqpgCIJZACdMsdvQAsb/yy04AF5s2UwPjayrkAA/LTIxgoNjXwmlQWCH4LiWPJYbZEiGHU390hjY5an1h5kEXlG+6B3RhPnSK9l5YXhl4CigX1tD39g5ktafdF7qPxU2sBzYMuMPNkv2eEsG0gE46EtlK2u+7GQXkbAAAA="
+  },
+  "yunnan-jump": {
+    "alt": "云南的蓝天和红草之间，他跳了起来",
+    "variants": [
+      {
+        "src": "/wedding/yunnan-jump-360-8c966cdc4bdd.webp",
+        "width": 360,
+        "height": 413
+      },
+      {
+        "src": "/wedding/yunnan-jump-640-f6d3d6d70941.webp",
+        "width": 640,
+        "height": 735
+      },
+      {
+        "src": "/wedding/yunnan-jump-960-6fc177c38e38.webp",
+        "width": 960,
+        "height": 1102
+      },
+      {
+        "src": "/wedding/yunnan-jump-1600-ae76731ef064.webp",
+        "width": 1600,
+        "height": 1837
+      }
+    ],
+    "placeholder": "data:image/webp;base64,UklGRvAAAABXRUJQVlA4IOQAAACwBQCdASoYABwAPxF6t1MsJ6WiqAqpgCIJbACdMoR01t04524eqXolsmDkzRhQZdQS9HZccKAA/sdTNZViVGVkbWtiAGClI5AtzYmA/g5TNWTaQSBI15626lyghH6ONu+B1Id1uo6z6JpUG63EEvvXNQb5CTp5kKTHI0f5hpeDYCoBzM779jAY1l02wpQ37huO/UnIeoQrYuEsffizF9heoPI44VO7zjh6OZBttCpUnvHZHejqdQnXbreISPEy91CTgIaZUazGG1LD3AWEjba1ZyzliDNLRP0YaSQIKAJZH+hlAAA="
+  },
+  "yunnan-field": {
+    "alt": "她站在红草与蓝天之间",
+    "variants": [
+      {
+        "src": "/wedding/yunnan-field-360-ea01f0600649.webp",
+        "width": 360,
+        "height": 406
+      },
+      {
+        "src": "/wedding/yunnan-field-640-b046212fdc5a.webp",
+        "width": 640,
+        "height": 721
+      },
+      {
+        "src": "/wedding/yunnan-field-960-d810dbc8a1f8.webp",
+        "width": 960,
+        "height": 1082
+      },
+      {
+        "src": "/wedding/yunnan-field-1600-c0eac953363a.webp",
+        "width": 1600,
+        "height": 1803
+      }
+    ],
+    "placeholder": "data:image/webp;base64,UklGRvAAAABXRUJQVlA4IOQAAABwBgCdASoYABsAPxF6s1QsJ6QjKAqpgCIJbACdMoR05f/2P+A1QZAlGenlzCEcdiIynuNxAoV9aovak8AA8p0gYvABWtBzTu/6x5Ss0xPHNcsinoFVIpX+Hdr/wG70TPdLAlvycHKXck/MRc617mA5LR/+TKDWR61oOCu3q6S/2tcNPyrOQI2LOz3aEFrzj5wL4W0kWLZKntqpShjds93EGLPMwyWXNWKPFziTyxsQuqZb2LZ+4N0LSGg3VyeJlJHYtNGbVPgiUKsPIYZu80vOotfW5BI0956YjUMDDz5JHyDAAAA="
+  },
+  "yunnan-portrait": {
+    "alt": "我们靠在一起留影",
+    "variants": [
+      {
+        "src": "/wedding/yunnan-portrait-360-b36fcada7dd4.webp",
+        "width": 360,
+        "height": 270
+      },
+      {
+        "src": "/wedding/yunnan-portrait-640-28a51d571ed8.webp",
+        "width": 640,
+        "height": 480
+      },
+      {
+        "src": "/wedding/yunnan-portrait-960-e071a3ffae56.webp",
+        "width": 960,
+        "height": 720
+      },
+      {
+        "src": "/wedding/yunnan-portrait-1600-e7ed5abc23e7.webp",
+        "width": 1600,
+        "height": 1200
+      }
+    ],
+    "placeholder": "data:image/webp;base64,UklGRrIAAABXRUJQVlA4IKYAAACQBQCdASoYABIAPxF2slIsJySiqA1RgCIJaACsMzL6ACUS73VRD0l+A35zE40upwhMJb15EAD+UtQ2l0reYu/5/P/KbZChRbS/Oi9YlKWjxcm0r8TfXHUiJz1oDDiZfZyMG2lehz4Cx6bLMkdEnUQgvN48TcJRbs3sYTry3EhMYZnwv/Z8jMfCOLHNUON5DtkOduLW+Q523ML4MB6bXjlGmRIA4UgA"
+  },
+  "yunnan-pond": {
+    "alt": "我们在铺满叶片的池塘旁留影",
+    "variants": [
+      {
+        "src": "/wedding/yunnan-pond-360-4e6ba955bd8c.webp",
+        "width": 360,
+        "height": 251
+      },
+      {
+        "src": "/wedding/yunnan-pond-640-b542a8f4f4d3.webp",
+        "width": 640,
+        "height": 445
+      },
+      {
+        "src": "/wedding/yunnan-pond-960-275a490696fc.webp",
+        "width": 960,
+        "height": 668
+      },
+      {
+        "src": "/wedding/yunnan-pond-1552-f47e11341a80.webp",
+        "width": 1552,
+        "height": 1080
+      }
+    ],
+    "placeholder": "data:image/webp;base64,UklGRqwAAABXRUJQVlA4IKAAAACwBACdASoYABEAPxF8s1QsJ6QjKAqpgCIJYwC90AdE1o2Zzlsp3Ri4eZaIQpyAAP4mPFbc6SpyKNpUhoxsbHkMkETftRc5pl6GiWrbCKAGPnYAt76Ot0sfSN14jzXpsaKXWQw7x1udvbvBuzRg0GdbUkRh2v0TX2QusPY/sdpmGW79S9tXZUzDhZdTVQgOuEwJIxrvCpdrALVF23zg4AAA"
+  },
+  "yunnan-red": {
+    "alt": "红色背景前，我们笑着合影",
+    "variants": [
+      {
+        "src": "/wedding/yunnan-red-360-ff3ccdb73098.webp",
+        "width": 360,
+        "height": 220
+      },
+      {
+        "src": "/wedding/yunnan-red-640-dc8dc9c1c56d.webp",
+        "width": 640,
+        "height": 391
+      },
+      {
+        "src": "/wedding/yunnan-red-960-95bc9fa0ebc1.webp",
+        "width": 960,
+        "height": 587
+      },
+      {
+        "src": "/wedding/yunnan-red-1600-009ef878bd40.webp",
+        "width": 1600,
+        "height": 978
+      }
+    ],
+    "placeholder": "data:image/webp;base64,UklGRpIAAABXRUJQVlA4IIYAAAAwBACdASoYAA8APxFysFAsJqSisAgBgCIJbACdMoR2WBonf5qvFJqcYAAA/lPYigeEz5ItTcno8sxn25tSch3SHIXqXZVW0NdVIhHFdECILJqSNgGlD/yJ23b9dLlyDtrqtXs/L64tfjt1EgU7E6T2mwe/jkD6/hqlXjUkvMx++iwL3WKAAA=="
+  },
+  "hike-rain": {
+    "alt": "徒步时，大家撑着伞一起合影",
+    "variants": [
+      {
+        "src": "/wedding/hike-rain-360-7d16e63ed2e8.webp",
+        "width": 360,
+        "height": 271
+      },
+      {
+        "src": "/wedding/hike-rain-640-294e38264236.webp",
+        "width": 640,
+        "height": 481
+      },
+      {
+        "src": "/wedding/hike-rain-960-c8ece4cb1af4.webp",
+        "width": 960,
+        "height": 722
+      },
+      {
+        "src": "/wedding/hike-rain-1437-6bd5217695c9.webp",
+        "width": 1437,
+        "height": 1080
+      }
+    ],
+    "placeholder": "data:image/webp;base64,UklGRsoAAABXRUJQVlA4IL4AAABwBQCdASoYABIAPxF8tVOsJ6SiqAqpgCIJaADDNywToYT+OkPYMxmnywdhHSX0thHHHYfAAP6/e3RbcHpGIgg1FZ11xIrBdq05ZrhT18ZmZl1h+VtjsmD0OCj4vxnM1mshBb04s4EZGV5pLYXKj4WTdJkK1fJCkmsRjAoNeMixPIJOVXHTQOCZqoOE2iCsOye0R9KEMMFYMoq6c+D57uPlyhv6Qr3r38ATLWTo4sLOTgkBeweCl8g1SZjoAAAA"
+  },
+  "hike-bamboo": {
+    "alt": "我们站在竹林前",
+    "variants": [
+      {
+        "src": "/wedding/hike-bamboo-360-86cc5543aaf1.webp",
+        "width": 360,
+        "height": 270
+      },
+      {
+        "src": "/wedding/hike-bamboo-640-3ac737836a2e.webp",
+        "width": 640,
+        "height": 480
+      },
+      {
+        "src": "/wedding/hike-bamboo-960-00befcbcfc7e.webp",
+        "width": 960,
+        "height": 720
+      },
+      {
+        "src": "/wedding/hike-bamboo-1440-abfea0ab64c0.webp",
+        "width": 1440,
+        "height": 1080
+      }
+    ],
+    "placeholder": "data:image/webp;base64,UklGRpYAAABXRUJQVlA4IIoAAADwBACdASoYABIAPxF+tVWsJ6SjKAgBgCIJYwDCs1XBPEM3ffkLeVRE04G3NfGSLvgA/tx5FZ2MtZha37si/7iKm5frkyMhUoncDMbcEoiadrz95sEzERFMGkLwY9xmpU1dxzZaCYzT+hOdrm1BHRURrbuIdhRorCbsHjdc1UBmTLoS9Khgt+kAAAA="
+  },
+  "hike-path": {
+    "alt": "几个人沿着林间小路往前走",
+    "variants": [
+      {
+        "src": "/wedding/hike-path-360-ab7c7338adff.webp",
+        "width": 360,
+        "height": 480
+      },
+      {
+        "src": "/wedding/hike-path-640-23d4a66a537d.webp",
+        "width": 640,
+        "height": 853
+      },
+      {
+        "src": "/wedding/hike-path-960-29e093264e76.webp",
+        "width": 960,
+        "height": 1280
+      },
+      {
+        "src": "/wedding/hike-path-1080-21899746a86e.webp",
+        "width": 1080,
+        "height": 1440
+      }
+    ],
+    "placeholder": "data:image/webp;base64,UklGRuYAAABXRUJQVlA4INoAAAAwBgCdASoYACAAPxF8s1QsJ6QjKAqpgCIJZQDDda6Wz5ogizvgMXN1aWqfwX7YSOPWDCmVSLf2gioAAP7xeMJF3y3TzPIcr3zUfcFsXnzwcjvVVrTnI0M5TB+7B3Kl4N7y/GYzBsqloKE5snsDnjhkEdRV5vArqri+SXz4bluTtbQHm9CBHBfc6/Dq8DjmMUBuqpmKPxuMZRQCuqDWhxbXk6P4vDVznFjZcWI0wy1YMAwcggHjWcd3VkyWD/EFGfJtSRmZ6e/yD9ZcWeeTTIULSY42P56KgiAAAA=="
+  },
+  "hike-mountains": {
+    "alt": "我们在山景前举起手臂",
+    "variants": [
+      {
+        "src": "/wedding/hike-mountains-360-04ac36d74c81.webp",
+        "width": 360,
+        "height": 483
+      },
+      {
+        "src": "/wedding/hike-mountains-640-7c35735111b2.webp",
+        "width": 640,
+        "height": 859
+      },
+      {
+        "src": "/wedding/hike-mountains-960-0f110067417b.webp",
+        "width": 960,
+        "height": 1288
+      },
+      {
+        "src": "/wedding/hike-mountains-1080-703b8b909a2b.webp",
+        "width": 1080,
+        "height": 1449
+      }
+    ],
+    "placeholder": "data:image/webp;base64,UklGRqIAAABXRUJQVlA4IJYAAAAwBQCdASoYACAAPxGAt1WsJ6UjKAgBgCIJYwC06FbPgTJP3DBbLrNBc6tdzxrA16aKwAD++LGkmM4bGWodk+gWpwKop+pYY86FQIZacTcsPaHACgItKjVfTZtare89+7mU6wLE324b1T0AMlWgdGG0n8Fg5WnKKKpIrKFZwgIRUiGCYELUnDJl2ENJI5mrxSm7FBoWAAA="
+  },
+  "suzhou-garden": {
+    "alt": "苏州的树荫下，我们在花丛旁合影",
+    "variants": [
+      {
+        "src": "/wedding/suzhou-garden-360-9eff3eb54526.webp",
+        "width": 360,
+        "height": 270
+      },
+      {
+        "src": "/wedding/suzhou-garden-640-d0bbc047cb97.webp",
+        "width": 640,
+        "height": 480
+      },
+      {
+        "src": "/wedding/suzhou-garden-960-39bb0d2bc870.webp",
+        "width": 960,
+        "height": 720
+      },
+      {
+        "src": "/wedding/suzhou-garden-1600-7dc47944548c.webp",
+        "width": 1600,
+        "height": 1200
+      }
+    ],
+    "placeholder": "data:image/webp;base64,UklGRrIAAABXRUJQVlA4IKYAAADQBACdASoYABIAPxF8slQsJ6QjKAqpgCIJYwDI1AcIfxvmizRIWzG9tRVAhEbgAAD+YIkWMlnYMtX0LFmCetsUR+nxEEyOUuCXslpGGGmjVwn6xH2oysyhkafV4I/4wR5QZbx2nMVOmZvCVyOJXwVdS8FwTtb7PZ5HgyHtA6lWt0wdGACj31BAD4fN8T4vV1jGbZQ9MSOylPmIMzEV1g8+A8PWMAAA"
+  },
+  "guilin-tree": {
+    "alt": "桂林草地上的一棵大树和两个人",
+    "variants": [
+      {
+        "src": "/wedding/guilin-tree-360-f22293ce11df.webp",
+        "width": 360,
+        "height": 540
+      },
+      {
+        "src": "/wedding/guilin-tree-640-42e530fc2427.webp",
+        "width": 640,
+        "height": 960
+      },
+      {
+        "src": "/wedding/guilin-tree-960-e78dc9476a6c.webp",
+        "width": 960,
+        "height": 1440
+      },
+      {
+        "src": "/wedding/guilin-tree-1280-e9ada72392ae.webp",
+        "width": 1280,
+        "height": 1920
+      }
+    ],
+    "placeholder": "data:image/webp;base64,UklGRrIAAABXRUJQVlA4IKYAAABwBQCdASoYACQAPxF0sFCsJqSitVQIAYAiCWMAwNw5YFhu7/ReG2TmIL6zSdfLsfUXnVIAAP6MRNG3Eh4vpuF+prHlyuTgey2ZOvcgTI7B5LMiAjAruRHl8jQJEW4woWVqIYDKos57sXBCk+s6zlgGoNWpRWGFZrD2Ly2IROGHzJvDLdoZNAseetafFB2xDuqvxnsnJMvj/X/SerlLMBlIIv5PWgAA"
+  },
+  "guilin-street": {
+    "alt": "桂林游玩时拍下的街景与合影",
+    "variants": [
+      {
+        "src": "/wedding/guilin-street-360-bf502bc72484.webp",
+        "width": 360,
+        "height": 800
+      },
+      {
+        "src": "/wedding/guilin-street-640-77ce0df27370.webp",
+        "width": 640,
+        "height": 1422
+      },
+      {
+        "src": "/wedding/guilin-street-864-fc090589acf2.webp",
+        "width": 864,
+        "height": 1920
+      }
+    ],
+    "placeholder": "data:image/webp;base64,UklGRrYBAABXRUJQVlA4IKoBAACQCQCdASoYADUAPxF6tlSsJyUjKAlZgCIJQBhWbewO8+2zW69cZJSrNGhi7tv1VNqvoqr/KPSRpjpD40h9p8Ns6MsxhIoYumm8aPVzjlW9amCDlfpIAP6te72S49yPa6iAYp35r/cIKw9VLNqNmBN6E/njWqT1fHdrEVk0HTtaVMdTNmElY+o17aV5zCU/UXcBenkFL/jlH/SHZzSeXonfAgA2AZLKd1udHK1q7Rtpd8NdedxeDw5bTWIcaupK/gAtLq/B+JgUPZ4MFHQssJsMe9u3S0o+6Atpy4G4ZHFzoIlvg634Oo7QSRO4zW5l1D89pQ8fRl1qPQ14vrKzbmYyZrtLQz7Y2/PtyoDYQ+qRCNYJBzAxHhmaNWGcgNmVbJwTjvL1P8bYCffwZH8M9vMRBDIBSlB4CmJYXUY2GBMI0UPpAp0CB1ofiBNvYO4ecnH82dWqVLEO0jvq1jd3pZOLnXyuZYW2tUh67rt8gD/ibLyB8NVDr8DmYOD/1l2iIvJabYl/bQDJbi9IhPVC8JwskbBltUr0YQGQLXLo6cc+2rJTwrpSVqpAAAA="
+  },
+  "first-ski": {
+    "alt": "头一次一起滑雪，我们穿着蓝色雪服合影",
+    "variants": [
+      {
+        "src": "/wedding/first-ski-360-b55066e9e7f4.webp",
+        "width": 360,
+        "height": 270
+      },
+      {
+        "src": "/wedding/first-ski-640-eba08072917f.webp",
+        "width": 640,
+        "height": 480
+      },
+      {
+        "src": "/wedding/first-ski-960-a0cda2cbd38d.webp",
+        "width": 960,
+        "height": 720
+      },
+      {
+        "src": "/wedding/first-ski-1440-224314148236.webp",
+        "width": 1440,
+        "height": 1080
+      }
+    ],
+    "placeholder": "data:image/webp;base64,UklGRugAAABXRUJQVlA4INwAAAAwBgCdASoYABIAPxF8tFOsJ6SiqAqpgCIJbACdL0LGXw3ikYBWEf8lBanUJl801n9sxZj5DHoTWuAAAMsey/jP/Hd5WIIwbvCs8PjUP9kwp1sD27D+Q0RL6ec8E3y6K7PADw7DjAHNJlTZkmry7/vZLGuFTKvxifAkBa3Y1W+iNW4y5S9ttT94+9PtIqc5S0+RmucESsETrOlDCjWW4JNbICqaIi0/Fm8YfRTyJXYRd298eFhPTopW48OkvTpXTPrbTyZl9qdw9PJ0/GnlMb24uP7cePa9C6RDAAAA"
+  },
+  "concert-gem": {
+    "alt": "在邓紫棋演唱会的看台上，我们靠在一起",
+    "variants": [
+      {
+        "src": "/wedding/concert-gem-360-aaa0374e930b.webp",
+        "width": 360,
+        "height": 203
+      },
+      {
+        "src": "/wedding/concert-gem-640-5ab364048110.webp",
+        "width": 640,
+        "height": 360
+      },
+      {
+        "src": "/wedding/concert-gem-960-e1eb73aea75b.webp",
+        "width": 960,
+        "height": 540
+      },
+      {
+        "src": "/wedding/concert-gem-1600-cea8b480a456.webp",
+        "width": 1600,
+        "height": 900
+      }
+    ],
+    "placeholder": "data:image/webp;base64,UklGRqoAAABXRUJQVlA4IJ4AAABwBACdASoYAA4APxFysFAsJqSisAgBgCIJYwC2yywTpAm2mfPNuH4krr1+oAD+nrrTzE2Hh3+zXt8qWwKGGEA4pm06twSZu2HRH3trfx+EWvB06JUC5Q2jbHD8n9l3e1ZTii4iD4vlBzZ7/PJwQdALBE+DR4mUzcuO0Y37N50YYXKqa+gs8JsxT/6VxEgIYVzCQa3fhBaGejhxjgAAAA=="
+  },
+  "concert-xu": {
+    "alt": "我们在许嵩演唱会场内合影",
+    "variants": [
+      {
+        "src": "/wedding/concert-xu-360-a7b10e7a2a0b.webp",
+        "width": 360,
+        "height": 270
+      },
+      {
+        "src": "/wedding/concert-xu-640-66fb200c5a14.webp",
+        "width": 640,
+        "height": 481
+      },
+      {
+        "src": "/wedding/concert-xu-960-dd93ea17c84b.webp",
+        "width": 960,
+        "height": 721
+      },
+      {
+        "src": "/wedding/concert-xu-1600-8c2748af7c00.webp",
+        "width": 1600,
+        "height": 1202
+      }
+    ],
+    "placeholder": "data:image/webp;base64,UklGRrIAAABXRUJQVlA4IKYAAABwBQCdASoYABIAPxFyslKsJiSisBgIAYAiCUAY5gIdBIKA686Ji9c3RXsL5kpdEC8dLs5AAP14b31Or4gbgABij6sSGLm+wwmOD7beXSKdQ8DDk40zSxWJ2Z1bp+8f6bWlLoWz4IYnYQMRp+/qJfh7o9uFZ5d2kifuRtt0phEsxMRd60m+eZ0pRrnVhsxtROZo/IRfRhT4qLJK0cw5rmxty8GLgAAA"
+  },
+  "families-together": {
+    "alt": "两家人第一次见面时的合照",
+    "variants": [
+      {
+        "src": "/wedding/families-together-360-f11436dc2646.webp",
+        "width": 360,
+        "height": 270
+      },
+      {
+        "src": "/wedding/families-together-640-5b9c820e86fa.webp",
+        "width": 640,
+        "height": 481
+      },
+      {
+        "src": "/wedding/families-together-960-ea3a4615fc6a.webp",
+        "width": 960,
+        "height": 721
+      },
+      {
+        "src": "/wedding/families-together-1600-b9dd6767ea9c.webp",
+        "width": 1600,
+        "height": 1202
+      }
+    ],
+    "placeholder": "data:image/webp;base64,UklGRrAAAABXRUJQVlA4IKQAAACQBQCdASoYABIAPxF6tlOsJ6UiqAqpgCIJYwC/ayQP+AWWmdMdvMlT8yOvUar0JTAU2RZ+wAD+4vrI25PC4ScEaynjvDAQXuuflmoBMdd1PIGgZBLj143WyeFL0jqW5lh1oQniNDV5EAGdQ9bjBsPXf10wqgEe9U6XDwPEDOzMX2dVNpW+BRwloj1jZRhABo0527NMPod/3n1kHC0sUCYD7TMAAA=="
+  },
+  "harbin-marker": {
+    "alt": "我们在界碑两旁合影",
+    "variants": [
+      {
+        "src": "/wedding/harbin-marker-360-2984c36ce771.webp",
+        "width": 360,
+        "height": 482
+      },
+      {
+        "src": "/wedding/harbin-marker-640-f9378434ec62.webp",
+        "width": 640,
+        "height": 857
+      },
+      {
+        "src": "/wedding/harbin-marker-960-dd808905be3f.webp",
+        "width": 960,
+        "height": 1285
+      },
+      {
+        "src": "/wedding/harbin-marker-1434-b52566837fd0.webp",
+        "width": 1434,
+        "height": 1920
+      }
+    ],
+    "placeholder": "data:image/webp;base64,UklGRu4AAABXRUJQVlA4IOIAAAAwBgCdASoYACAAPxFyslMsJiSisBgIAYAiCWYAtQiJHAAm1B5eYjkKctdLdb6O5ZcI2kksMX0NulkAAP6RcpmuhwwGpwu8vG/ziMGc7pF9CHUMrHkrWrV00SASxamnH1fn4mDyI6UKsvs8hO0G1zth20oR0Vmaflf3l0LPP4Swbv1qi96aew2oWZVppjropsVi+MQs8RvL+tOoLuR4WhmUcLE6V7dwyl2mM2AfZjeTgjECwEajs7lgmhaZvXcSA2/AkG2A78lLsmQx5OFLUOI/gcA0ATlyRX1DkKevatbMMYAA"
+  },
+  "harbin-winter": {
+    "alt": "哈尔滨旅行时，我们穿着厚外套合影",
+    "variants": [
+      {
+        "src": "/wedding/harbin-winter-360-a29d4fbbfd3c.webp",
+        "width": 360,
+        "height": 285
+      },
+      {
+        "src": "/wedding/harbin-winter-640-329e6ebc9234.webp",
+        "width": 640,
+        "height": 507
+      },
+      {
+        "src": "/wedding/harbin-winter-960-a157062b2c24.webp",
+        "width": 960,
+        "height": 762
+      },
+      {
+        "src": "/wedding/harbin-winter-1600-951dbbae8788.webp",
+        "width": 1600,
+        "height": 1269
+      }
+    ],
+    "placeholder": "data:image/webp;base64,UklGRtoAAABXRUJQVlA4IM4AAACwBQCdASoYABMAPxF8s1QsJ6QjKAqpgCIJbACdOUAlAJkAKiO1X4mj5xTtrYFLU64lKT4ZRAAA/F2xBOUV1T+d96RwXjt6KfwY3HgpF0cuS7aWBlgBw67a075u2msFwnFP82khzp/x7MGdGsDjr/Dp1FXaX0xRCqZhPWqFqQWg/Z2ioyXKsl1+MC7B7wm3iwtOJTeVMM7M+JjYVH+n7/JW32YsXX17IH7qOXd1ha9yKcN3QrK+K2W3zgivawpELF4CMKkEEFoCR2SKwwAAAA=="
+  },
+  "harbin-landscape": {
+    "alt": "哈尔滨旅途中拍下的弯曲道路和水岸",
+    "variants": [
+      {
+        "src": "/wedding/harbin-landscape-360-79dd3edb302d.webp",
+        "width": 360,
+        "height": 270
+      },
+      {
+        "src": "/wedding/harbin-landscape-640-afcc6a63f4e4.webp",
+        "width": 640,
+        "height": 480
+      },
+      {
+        "src": "/wedding/harbin-landscape-960-ee94e8fe8935.webp",
+        "width": 960,
+        "height": 720
+      },
+      {
+        "src": "/wedding/harbin-landscape-1600-9c456d182e42.webp",
+        "width": 1600,
+        "height": 1200
+      }
+    ],
+    "placeholder": "data:image/webp;base64,UklGRqoAAABXRUJQVlA4IJ4AAADQBACdASoYABIAPxF+tlWsJ6SjKAgBgCIJagCdHX+gOLnFSn+3AY8adHXYRCfwAAD8jHjZYdBlDgtD8U3FSwHWfPodAvNe6e2taWI3D0umC3YhjyFXlpkbMjmxHdJkYkIwCD1u1BbgVws6ZeAITY9Gf6oP8n8Te8Z3stNc2b56DYShb1jq4DiK37DLnAY5cVjwGtDHA5eWednSMCgAAA=="
+  },
+  "concert-wang": {
+    "alt": "王力宏演唱会现场亮着的舞台",
+    "variants": [
+      {
+        "src": "/wedding/concert-wang-360-35b23ae8df5d.webp",
+        "width": 360,
+        "height": 480
+      },
+      {
+        "src": "/wedding/concert-wang-640-12aeeb5eb1e8.webp",
+        "width": 640,
+        "height": 853
+      },
+      {
+        "src": "/wedding/concert-wang-960-17448b6f1b03.webp",
+        "width": 960,
+        "height": 1280
+      },
+      {
+        "src": "/wedding/concert-wang-1440-1e23c4bbe1df.webp",
+        "width": 1440,
+        "height": 1920
+      }
+    ],
+    "placeholder": "data:image/webp;base64,UklGRlYAAABXRUJQVlA4IEoAAADwAwCdASoYACAAPxFysFAsJqSisBgMAYAiCWcAAQDwIjPeUQB7bY+AAP70IeNIapZi7qXrWoq785DqWb/4b6RkH9JI9So6hvUcAA=="
+  },
+  "chaozhou-night": {
+    "alt": "夜色中亮着灯的潮州古楼",
+    "variants": [
+      {
+        "src": "/wedding/chaozhou-night-360-1b217283e61e.webp",
+        "width": 360,
+        "height": 270
+      },
+      {
+        "src": "/wedding/chaozhou-night-640-40b0089a50e8.webp",
+        "width": 640,
+        "height": 480
+      },
+      {
+        "src": "/wedding/chaozhou-night-960-3738bd903950.webp",
+        "width": 960,
+        "height": 720
+      },
+      {
+        "src": "/wedding/chaozhou-night-1440-df993fc0e86a.webp",
+        "width": 1440,
+        "height": 1080
+      }
+    ],
+    "placeholder": "data:image/webp;base64,UklGRpgAAABXRUJQVlA4IIwAAADwBACdASoYABIAPxF0s1KsJqSisBgIAYAiCUAWnQId/g981d2ls2ZyKkpB4rzlQgAA/u5/fpp/EDdqn8gMoLnH9QneBfg7psdRAQ0Smg9UmaIfgDZlXkBwl6kwa6t/Z9umEQLdsTyoChQ5mnqDb//Ty+pFlJqJM2MN4uoLD1pHjvyP/THDGRGoXjH8AA=="
+  },
+  "balloons-stall": {
+    "alt": "粉色摊位后的伙伴们",
+    "variants": [
+      {
+        "src": "/wedding/balloons-stall-360-9649a000d38c.webp",
+        "width": 360,
+        "height": 540
+      },
+      {
+        "src": "/wedding/balloons-stall-640-291e0ed21761.webp",
+        "width": 640,
+        "height": 959
+      },
+      {
+        "src": "/wedding/balloons-stall-960-49d957fdc423.webp",
+        "width": 960,
+        "height": 1439
+      },
+      {
+        "src": "/wedding/balloons-stall-1281-3f2379ee6847.webp",
+        "width": 1281,
+        "height": 1920
+      }
+    ],
+    "placeholder": "data:image/webp;base64,UklGRigBAABXRUJQVlA4IBwBAACQBgCdASoYACQAPxF6tFOsJ6SiqqgBgCIJaAC4My/TpQaVlzjOhZpLd1QeWckogPANjVMsFVkhV4EQQUwAAP4JLtKbbEVUBBwy2xNLZTHetSMrrTwrnxB9VJ+5bu4mz1JVt3JEYuDbc4nutFWsX1zVxuyMplzNjFSyg0uQPGNDYmgOoq8qQdydD4VoHG2AnNNswpvCmksgJRRU8sg5cimW3ZtMfzfKCnnYTVjJxuCdo0cIR5YxNXEY58d3ZMxlTEcj26C19QtFCT3W/tj1CSj42NEIGog9b025QSWiv/27djOUc5v+Jgy5BCVZOw3OL8tq22TPCXLEoeLURkhp160kFOdB+0b3OwK33vQUREKv/0+FYX39R6eQAAAAAA=="
+  },
+  "hike-group-start": {
+    "alt": "徒步伙伴们在路边合影",
+    "variants": [
+      {
+        "src": "/wedding/hike-group-start-360-9d4ef4ca7254.webp",
+        "width": 360,
+        "height": 270
+      },
+      {
+        "src": "/wedding/hike-group-start-640-404160ccace7.webp",
+        "width": 640,
+        "height": 480
+      },
+      {
+        "src": "/wedding/hike-group-start-960-eb89ba05569f.webp",
+        "width": 960,
+        "height": 720
+      },
+      {
+        "src": "/wedding/hike-group-start-1600-b047b3602c71.webp",
+        "width": 1600,
+        "height": 1200
+      }
+    ],
+    "placeholder": "data:image/webp;base64,UklGRoIAAABXRUJQVlA4IHYAAABwBACdASoYABIAPxF6tVOsJ6UiqAqpgCIJYwDMHBGasaCTKA/DZtvQxNr6wADhFc18t6Tpng7yVyZljiqASK88DWGANIS2tFPXjt7rAnTdkkF2WTAcu4oeCSOsSTTzGkvzobo3nBnenCFraIFEYIvEwI85xY4A"
+  },
+  "hike-group-steps": {
+    "alt": "徒步伙伴们在台阶上合影",
+    "variants": [
+      {
+        "src": "/wedding/hike-group-steps-360-cf5a60af9555.webp",
+        "width": 360,
+        "height": 270
+      },
+      {
+        "src": "/wedding/hike-group-steps-640-172d719080e4.webp",
+        "width": 640,
+        "height": 480
+      },
+      {
+        "src": "/wedding/hike-group-steps-960-6f522e680fc0.webp",
+        "width": 960,
+        "height": 720
+      },
+      {
+        "src": "/wedding/hike-group-steps-1600-513dc9f67bd8.webp",
+        "width": 1600,
+        "height": 1200
+      }
+    ],
+    "placeholder": "data:image/webp;base64,UklGRtIAAABXRUJQVlA4IMYAAADQBQCdASoYABIAPxF+tlWsJ6SjKAgBgCIJZQDMIagcYFUxlv7duOmtTcLz1/iBiJXJvoEcwacAAP6G6kG4mK6B6I2JAmfsFLXP7zeFHiMStk3lnb+jXZ5VwgWxOVFysde+Gsco+PG/LjMYah4pQ+HQU/wpME5ypOLKDCTe0KuLyiThH4rFZa7LDZ3MasW/aLaJ5zxGsenSIVMlEos3drm7O6SjlYgxJgNlo3haIHixqvQGMAZ3ztSg8FWneAZXvFLpyAC8YAA="
+  },
+  "hike-wooded-slope": {
+    "alt": "沿着树林间的山坡小径徒步",
+    "variants": [
+      {
+        "src": "/wedding/hike-wooded-slope-360-18a2540d39d9.webp",
+        "width": 360,
+        "height": 571
+      },
+      {
+        "src": "/wedding/hike-wooded-slope-640-85ce102d9761.webp",
+        "width": 640,
+        "height": 1015
+      },
+      {
+        "src": "/wedding/hike-wooded-slope-960-a9d235af6c89.webp",
+        "width": 960,
+        "height": 1522
+      },
+      {
+        "src": "/wedding/hike-wooded-slope-1211-f235db345acf.webp",
+        "width": 1211,
+        "height": 1920
+      }
+    ],
+    "placeholder": "data:image/webp;base64,UklGRhABAABXRUJQVlA4IAQBAADwBgCdASoYACYAPxF+sFMsKKQiqrgMAYAiCWMAwggHjCwtyqQOK8pfC7FrvcAwopA/FsQQeIZJ4+SRHedVuQgAAP7gjZXZrfNnYhztd9Q4Dv4DIqhWZndnk/TpHjjUl/YvTSv5idV6xWtNNYM9ppLS/I8wlAExnKvDJVos0nG7NeoCy6KWetV6Z/zteMD/ldOp88YPXW8CE4gmeacbSkyuZS5gIzJHC7SOyAQTdv5D69H4YegzcJgFhCyplw9gafigh98ixUgv6EZpFhkKX/znhXkVWpyjVnI5oRk1dbkhcK9oFYCDqsTsHY6YRyPrzHDWYHdQnb9enIdKv0x1vAnozlgAAA=="
+  },
+  "suzhou-lane": {
+    "alt": "苏州小巷里的背影",
+    "variants": [
+      {
+        "src": "/wedding/suzhou-lane-360-5c6a73ae9b53.webp",
+        "width": 360,
+        "height": 270
+      },
+      {
+        "src": "/wedding/suzhou-lane-640-b5491119a936.webp",
+        "width": 640,
+        "height": 480
+      },
+      {
+        "src": "/wedding/suzhou-lane-960-83078bb04a4d.webp",
+        "width": 960,
+        "height": 720
+      },
+      {
+        "src": "/wedding/suzhou-lane-1600-0b771ecea9bb.webp",
+        "width": 1600,
+        "height": 1200
+      }
+    ],
+    "placeholder": "data:image/webp;base64,UklGRnwAAABXRUJQVlA4IHAAAADQAwCdASoYABIAPxF6slIsJ6SisBgIAYAiCWcAACVbdcrJ/fLQjZgA4mLDseqtwAgpBM4XWUhPIwtM/l5afqTknESFYpJUctIp3CVmg2uxde8+LNJIVWf1gxpIVrOGtCkXiX6E7xLOWohQIvEtMYAA"
+  },
+  "suzhou-roof": {
+    "alt": "蓝天下的飞檐和黄墙",
+    "variants": [
+      {
+        "src": "/wedding/suzhou-roof-360-916c62206565.webp",
+        "width": 360,
+        "height": 270
+      },
+      {
+        "src": "/wedding/suzhou-roof-640-961ca140211c.webp",
+        "width": 640,
+        "height": 480
+      },
+      {
+        "src": "/wedding/suzhou-roof-960-58f75583a6cb.webp",
+        "width": 960,
+        "height": 720
+      },
+      {
+        "src": "/wedding/suzhou-roof-1600-b02ea7623d3a.webp",
+        "width": 1600,
+        "height": 1200
+      }
+    ],
+    "placeholder": "data:image/webp;base64,UklGRrYAAABXRUJQVlA4IKoAAABwBQCdASoYABIAPwluqlArpiOisAwBcCEJbACdM3a3cCmjnm3FbYghZTzfw46cdZJlULzIAP5RWDufMY4EjXE4KpU1Wl7QdPfwZLepDqNx3S6Vs38SfqliU1v0GEOza4tgG3G9jwvv0npRb503CT3ByT8tcNJLVoiDgqj1K18bBefj+uQV5V9MTXDwKjRhZatl1krv14T+hLYaH0OHtCxCFti2gArILcYAAA=="
+  },
+  "suzhou-arch": {
+    "alt": "透过黄墙门洞望见绿树",
+    "variants": [
+      {
+        "src": "/wedding/suzhou-arch-360-b1540d71f0c2.webp",
+        "width": 360,
+        "height": 270
+      },
+      {
+        "src": "/wedding/suzhou-arch-640-8941985cde96.webp",
+        "width": 640,
+        "height": 480
+      },
+      {
+        "src": "/wedding/suzhou-arch-960-b334ad4cefc3.webp",
+        "width": 960,
+        "height": 720
+      },
+      {
+        "src": "/wedding/suzhou-arch-1600-1cca09145ccc.webp",
+        "width": 1600,
+        "height": 1200
+      }
+    ],
+    "placeholder": "data:image/webp;base64,UklGRswAAABXRUJQVlA4IMAAAAAwBgCdASoYABIAPxF6tVOsJ6UiqAqpgCIJbACdMoR9H7NLf4pyASykFAN5DPSfbo52U6QjdwWwTiEAAP68kUtR9SGHjFla8UMIsstb/QFGUgI6pDiGMrAVYoalEGA7yzvuXkLJ3FAQ8HKZ8leihEcNuw/drb/ip/w/QX4LbomgRc7lC+FE/GCmHHG7W/W/eqib1lqiNZyrbZlWKmJ5dJNPCqTADeMRHvJngrT0PJlUNee1wsYSVq8WhhlXt4cYAAA="
+  },
+  "suzhou-blossoms": {
+    "alt": "屋檐旁映着蓝天的花枝",
+    "variants": [
+      {
+        "src": "/wedding/suzhou-blossoms-360-f804f777154b.webp",
+        "width": 360,
+        "height": 270
+      },
+      {
+        "src": "/wedding/suzhou-blossoms-640-217cd8f943ca.webp",
+        "width": 640,
+        "height": 480
+      },
+      {
+        "src": "/wedding/suzhou-blossoms-960-ccbc8c58ed6f.webp",
+        "width": 960,
+        "height": 720
+      },
+      {
+        "src": "/wedding/suzhou-blossoms-1600-13f5b38b737a.webp",
+        "width": 1600,
+        "height": 1200
+      }
+    ],
+    "placeholder": "data:image/webp;base64,UklGRt4AAABXRUJQVlA4INIAAABQBQCdASoYABIAPxF6s1QsJ6QjKAqpgCIJagCdMuIxg+gaz0LLoZUl+tFNo5Wrsva3KAAA8TyHBBI+JcTgjOcugqojtLsAItPDbylNRfFoGV339rKVxhPaG1DGxsb4ISboQYQP8bX3iIYUh20OH86ybyxaTM4zYh33ShrzEVxi2W1HP6Xjv9MYzg+QlwYwdYLuUGhsTaFg8buKNDBIaLjXnFA5QB9LHWsEur1Nm4X1o2oC8Hx45qVwUS0esshjgADQO2AHw58I5y0igjBLMuVcWAA="
+  },
+  "guilin-lotus": {
+    "alt": "荷叶间的侧影",
+    "variants": [
+      {
+        "src": "/wedding/guilin-lotus-360-0192abc79802.webp",
+        "width": 360,
+        "height": 240
+      },
+      {
+        "src": "/wedding/guilin-lotus-640-ac5faf7317c9.webp",
+        "width": 640,
+        "height": 427
+      },
+      {
+        "src": "/wedding/guilin-lotus-960-c46c4d504efe.webp",
+        "width": 960,
+        "height": 640
+      },
+      {
+        "src": "/wedding/guilin-lotus-1600-74c7946e0c7d.webp",
+        "width": 1600,
+        "height": 1067
+      }
+    ],
+    "placeholder": "data:image/webp;base64,UklGRqAAAABXRUJQVlA4IJQAAADQBACdASoYABAAPxFysFAsJqSisAgBgCIJbACdMoMljEvMqJGo9H+NHgLTlVvPAAD+5ezh1mtFrM4Q8y/5oDxU35hkofaWnOzWq7RvpbQaQ31ZCfAey1X1mGB9X/XdCc5LC60cXyDEhnlg3uZssN1/NEgyjj+VtIcBbkNL2A1sJlER9TeZMn2VRsZWsn2zdy3HYgAA"
+  },
+  "guilin-riverside": {
+    "alt": "牵着手站在桂林山水前",
+    "variants": [
+      {
+        "src": "/wedding/guilin-riverside-360-ae6a99c8d3fc.webp",
+        "width": 360,
+        "height": 480
+      },
+      {
+        "src": "/wedding/guilin-riverside-640-4668d8347e2f.webp",
+        "width": 640,
+        "height": 853
+      },
+      {
+        "src": "/wedding/guilin-riverside-960-fa00f772c7d0.webp",
+        "width": 960,
+        "height": 1280
+      },
+      {
+        "src": "/wedding/guilin-riverside-1440-1eeff5000a8d.webp",
+        "width": 1440,
+        "height": 1920
+      }
+    ],
+    "placeholder": "data:image/webp;base64,UklGRtoAAABXRUJQVlA4IM4AAACQBQCdASoYACAAPxF8sVSsJ6QjKAqpgCIJZgC7ADM9kcyss3WVxQ4OXMc4xtyJ1WRQ54BkAAD+059LRRSas2HjYAJDxWNvtVf4njGJ34nOgatqJjhfcWWRSEvWtrL7E/m2/7vJ6BhSqNNKBptQ+dtdIAotlAYjqSfTSNmPokJUB9EuAPBmnhGr+EOzqPDdXmRI3h8d96qC4iuw8wonRN+W4JJqXuaPgdRoqqVabkGsCb5tT/PeiqypGhFHSFxy4MzY+ZzSY4U3ZcerzoSAAA=="
+  },
+  "concert-xu-stage": {
+    "alt": "许嵩演唱会的舞台和大屏",
+    "variants": [
+      {
+        "src": "/wedding/concert-xu-stage-360-951c361e15d6.webp",
+        "width": 360,
+        "height": 203
+      },
+      {
+        "src": "/wedding/concert-xu-stage-640-c739dc035abc.webp",
+        "width": 640,
+        "height": 360
+      },
+      {
+        "src": "/wedding/concert-xu-stage-960-6c18184b173d.webp",
+        "width": 960,
+        "height": 540
+      },
+      {
+        "src": "/wedding/concert-xu-stage-1600-60e3b96c1b40.webp",
+        "width": 1600,
+        "height": 900
+      }
+    ],
+    "placeholder": "data:image/webp;base64,UklGRpAAAABXRUJQVlA4IIQAAAAQBACdASoYAA4APxFysVAsJqSisAgBgCIJQAALfiP6X0UEOPko895SAAD+wA1L8NCal/M8LOECntItonIiPmalg1EVEGstvw06foTHN7mKV7VEBCdK8s4GHTGTZskc0hqi5SR1jFCYbAN3VbjDC0GL01RA5ffDW6YrmvDqo31Y/xnGgAA="
+  },
+  "concert-xu-screen": {
+    "alt": "许嵩演唱会上亮着彩灯的大屏",
+    "variants": [
+      {
+        "src": "/wedding/concert-xu-screen-360-19412b4d5ec3.webp",
+        "width": 360,
+        "height": 203
+      },
+      {
+        "src": "/wedding/concert-xu-screen-640-7abb898564de.webp",
+        "width": 640,
+        "height": 360
+      },
+      {
+        "src": "/wedding/concert-xu-screen-960-2300ce488000.webp",
+        "width": 960,
+        "height": 540
+      },
+      {
+        "src": "/wedding/concert-xu-screen-1600-e6b440541d33.webp",
+        "width": 1600,
+        "height": 900
+      }
+    ],
+    "placeholder": "data:image/webp;base64,UklGRpgAAABXRUJQVlA4IIwAAADQAwCdASoYAA4APxFysFAsJqSisAgBgCIJagBUQocMhHGRYrxdDxIA/vDfDQrYYzjdxkHR/gv34l6WK/0i7bUOhKWGPaF4PiPIRcJDY+p/8Azyu0A7j7yWGEMut2eYh+qzoBn8LZWE4q+YCnSg39Uaf/erjfU6hpXqaWyHiClcis2fidwjbgskUAAAAA=="
+  },
+  "harbin-autumn": {
+    "alt": "哈尔滨旅途中，蓝天下的回眸",
+    "variants": [
+      {
+        "src": "/wedding/harbin-autumn-360-b131cb6cee1b.webp",
+        "width": 360,
+        "height": 480
+      },
+      {
+        "src": "/wedding/harbin-autumn-640-7ff17549b486.webp",
+        "width": 640,
+        "height": 853
+      },
+      {
+        "src": "/wedding/harbin-autumn-960-5be92c7743c2.webp",
+        "width": 960,
+        "height": 1279
+      },
+      {
+        "src": "/wedding/harbin-autumn-1441-ea0fc7f4cc51.webp",
+        "width": 1441,
+        "height": 1920
+      }
+    ],
+    "placeholder": "data:image/webp;base64,UklGRqgAAABXRUJQVlA4IJwAAACwBQCdASoYACAAPxF4sVIsJySiqA1RgCIJaACdMoSA2ElCG41Ka3NL0dypMLgad5tfbzuHDgAA/q9w7Z6hMbprnQ/PDQuSmN/zspqYBeWbrqU2fnI1CqlS7St64QJ1vAGSg2QdmYI/rfaXKErwUJh1lqHWb2djU6L+33N/8muFbXrrImG9q4Ey2MMLo6NoHZJfwpzErLt3Y8KAAAA="
+  },
+  "harbin-waterfront": {
+    "alt": "哈尔滨水岸边，穿浅色毛绒帽的照片",
+    "variants": [
+      {
+        "src": "/wedding/harbin-waterfront-360-783ff758a893.webp",
+        "width": 360,
+        "height": 203
+      },
+      {
+        "src": "/wedding/harbin-waterfront-640-419c1c343e87.webp",
+        "width": 640,
+        "height": 361
+      },
+      {
+        "src": "/wedding/harbin-waterfront-960-f827036ace5a.webp",
+        "width": 960,
+        "height": 542
+      },
+      {
+        "src": "/wedding/harbin-waterfront-1600-ff0f815c6687.webp",
+        "width": 1600,
+        "height": 903
+      }
+    ],
+    "placeholder": "data:image/webp;base64,UklGRogAAABXRUJQVlA4IHwAAADwAwCdASoYAA4APxFysFAsJqSisAgBgCIJbACdLwABKCtKTfzZKKAAAOyGpvf/LfpupVcFuntEBh8nEM5eUa3VDMri32PuFHzw2i6KC83j5No0octUu6u0hqI8kY0Qb7D0TyRq18PwZLWO34hOH1bBMmtfs6QtiQZ8w0AA"
+  },
+  "registration-celebration": {
+    "alt": "桌上的领证纪念相框、鲜花和甜点",
+    "variants": [
+      {
+        "src": "/wedding/registration-celebration-360-32bb67bf8eb6.webp",
+        "width": 360,
+        "height": 203
+      },
+      {
+        "src": "/wedding/registration-celebration-640-e06db4b654a3.webp",
+        "width": 640,
+        "height": 360
+      },
+      {
+        "src": "/wedding/registration-celebration-960-00f4b5ca10ea.webp",
+        "width": 960,
+        "height": 540
+      },
+      {
+        "src": "/wedding/registration-celebration-1600-aaab44ac28ab.webp",
+        "width": 1600,
+        "height": 900
+      }
+    ],
+    "placeholder": "data:image/webp;base64,UklGRo4AAABXRUJQVlA4IIIAAAAwBACdASoYAA4APxFysFAsJqSisAgBgCIJZACdABbCQyvYrFuOfKYqbEAA+eOBKrCbZNPnlUWB7QYTVy8sJiKrAvBR5/B8gU4/22d7FhgS8bv7ANSr5NqNJv2el9mrN85EawLtMYFPpiNZzL9n8YfHuhPSlIzP34GLIiK+Q73sAAAA"
+  },
+  "registration-photo-board": {
+    "alt": "我们在结婚证造型的相框里合影",
+    "variants": [
+      {
+        "src": "/wedding/registration-photo-board-360-4e391efdb25d.webp",
+        "width": 360,
+        "height": 246
+      },
+      {
+        "src": "/wedding/registration-photo-board-640-ae5b1a0fda3b.webp",
+        "width": 640,
+        "height": 437
+      },
+      {
+        "src": "/wedding/registration-photo-board-960-b315a2970dd2.webp",
+        "width": 960,
+        "height": 656
+      },
+      {
+        "src": "/wedding/registration-photo-board-1600-b390cb878e22.webp",
+        "width": 1600,
+        "height": 1093
+      }
+    ],
+    "placeholder": "data:image/webp;base64,UklGRpwAAABXRUJQVlA4IJAAAACwBACdASoYABAAPxFysFAsJqSisAgBgCIJaACdMoADYofrAIPDLHQTyqTokbkAAP6fsS+DxzjP5sGGEVYuB0Ee/k+DBVnMnrDx823KZNq9nLoj/R92hM29R9SKajUaV4XjF2A6ciquKv5bIf90klhJ9XZ4bwakybQzy9d4lhQk7psJ+V8Cq9AaOdTGXiwAAAA="
+  },
+  "registration-table": {
+    "alt": "桌上的结婚证、婚戒和红双喜",
+    "variants": [
+      {
+        "src": "/wedding/registration-table-360-299a9516f428.webp",
+        "width": 360,
+        "height": 203
+      },
+      {
+        "src": "/wedding/registration-table-640-f020469d7c9d.webp",
+        "width": 640,
+        "height": 360
+      },
+      {
+        "src": "/wedding/registration-table-960-18b4ad291592.webp",
+        "width": 960,
+        "height": 540
+      },
+      {
+        "src": "/wedding/registration-table-1600-df405e41a8bc.webp",
+        "width": 1600,
+        "height": 900
+      }
+    ],
+    "placeholder": "data:image/webp;base64,UklGRqAAAABXRUJQVlA4IJQAAAAwBACdASoYAA4APxFysFAsJqSisAgBgCIJbACw7BbyKWkko6PKjP+6uAAA/qlX1lsRAsVR55qaWcbNWqCXzzF86VwWr7DSJ27K0Y41QTMo09JEcnwjeVS+ePNXdRascns6nbpX5sXGfwykOtW5o4CR2gMOqXN3UT3L+NcU0d6DJxAu1YLzAArIVhwJQRKJ8eKgAAAA"
+  },
+  "registration-rings": {
+    "alt": "两枚婚戒放在支起的红色结婚证下",
+    "variants": [
+      {
+        "src": "/wedding/registration-rings-360-216c36ca194b.webp",
+        "width": 360,
+        "height": 203
+      },
+      {
+        "src": "/wedding/registration-rings-640-75b93823617e.webp",
+        "width": 640,
+        "height": 360
+      },
+      {
+        "src": "/wedding/registration-rings-960-92702722709b.webp",
+        "width": 960,
+        "height": 540
+      },
+      {
+        "src": "/wedding/registration-rings-1600-53b61314f69c.webp",
+        "width": 1600,
+        "height": 900
+      }
+    ],
+    "placeholder": "data:image/webp;base64,UklGRpYAAABXRUJQVlA4IIoAAACQBACdASoYAA4APxF4tFGsJyUisAgBgCIJbACdMoADNjM58YV01MbcGKt1OmAA/t61i1e0FuncMWHsLNcSDpBQ9mVczaFluoUOSV+1L2gYpMKfgLqt7UWT9E3hF6+6l/D8Vd08Gwj/7pgMPqe/1t/m36D0vJ8cwBU65IRZIKw3wINTwho/L1yIIAA="
+  }
+}

@@ -1,0 +1,99 @@
+.preview :global(.ant-image-preview-mask) {
+  background: #17221df5;
+}
+
+.preview :global(.ant-image-preview-header) {
+  display: none;
+}
+
+.preview :global(.wedding-photo-zoom-appear),
+.preview :global(.wedding-photo-zoom-enter),
+.preview :global(.wedding-photo-zoom-leave) {
+  animation-duration: 240ms;
+  animation-fill-mode: both;
+  animation-play-state: paused;
+  transform-origin: center !important;
+}
+
+.preview :global(.wedding-photo-zoom-appear-active),
+.preview :global(.wedding-photo-zoom-enter-active) {
+  animation-name: previewIn;
+  animation-timing-function: cubic-bezier(0.22, 1, 0.36, 1);
+  animation-play-state: running;
+}
+
+.preview :global(.wedding-photo-zoom-appear),
+.preview :global(.wedding-photo-zoom-enter) {
+  opacity: 0;
+}
+
+.preview :global(.wedding-photo-zoom-leave-active) {
+  animation-name: previewOut;
+  animation-duration: 180ms;
+  animation-timing-function: ease-out;
+  animation-play-state: running;
+  pointer-events: none;
+}
+
+@keyframes previewIn {
+  from {
+    opacity: 0;
+    transform: scale3d(0.94, 0.94, 1);
+  }
+  to {
+    opacity: 1;
+    transform: scale3d(1, 1, 1);
+  }
+}
+
+@keyframes previewOut {
+  from {
+    opacity: 1;
+    transform: scale3d(1, 1, 1);
+  }
+  to {
+    opacity: 0;
+    transform: scale3d(0.97, 0.97, 1);
+  }
+}
+
+.surface {
+  display: flex;
+  width: 100%;
+  height: 100%;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  cursor: zoom-out;
+  touch-action: none;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.surface:active {
+  opacity: 1;
+  scale: none;
+}
+
+.surface:focus-visible {
+  outline: 2px solid #f5f1e8;
+  outline-offset: -4px;
+}
+
+.surface :global(.ant-image-preview-img) {
+  /* Both resolutions occupy the same box, including thumbnails smaller than the viewport. */
+  width: min(100vw, calc(100dvh * var(--photo-aspect-ratio)));
+  height: auto;
+  aspect-ratio: var(--photo-aspect-ratio);
+  max-height: 100%;
+  cursor: inherit;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .preview :global(.wedding-photo-zoom-appear),
+  .preview :global(.wedding-photo-zoom-enter),
+  .preview :global(.wedding-photo-zoom-leave) {
+    animation-duration: 0.01ms;
+  }
+}
